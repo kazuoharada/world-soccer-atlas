@@ -1,0 +1,5826 @@
+[
+  {
+    "code": "is",
+    "numericCode": "352",
+    "name": "アイスランド",
+    "reading": "あいすらんど",
+    "englishName": "Iceland",
+    "region": "europe",
+    "capital": "Reykjavik",
+    "capitalReading": "reykjavik",
+    "areaKm2": 103000,
+    "population": 352721,
+    "currency": "Icelandic króna（ISK）",
+    "languages": [
+      "アイスランド語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%B9%E3%83%A9%E3%83%B3%E3%83%89",
+    "latLng": [
+      65,
+      -18
+    ]
+  },
+  {
+    "code": "ie",
+    "numericCode": "372",
+    "name": "アイルランド",
+    "reading": "あいるらんど",
+    "englishName": "Ireland",
+    "region": "europe",
+    "capital": "ダブリン",
+    "capitalReading": "だぶりん",
+    "areaKm2": 70273,
+    "population": 4867309,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "英語",
+      "アイルランド語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%83%AB%E3%83%A9%E3%83%B3%E3%83%89",
+    "latLng": [
+      53,
+      -8
+    ]
+  },
+  {
+    "code": "az",
+    "numericCode": "031",
+    "name": "アゼルバイジャン",
+    "reading": "あぜるばいじゃん",
+    "englishName": "Azerbaijan",
+    "region": "asia",
+    "capital": "Baku",
+    "capitalReading": "baku",
+    "areaKm2": 86600,
+    "population": 9939800,
+    "currency": "Azerbaijani manat（AZN）",
+    "languages": [
+      "アゼルバイジャン語",
+      "ロシア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%BC%E3%83%AB%E3%83%90%E3%82%A4%E3%82%B8%E3%83%A3%E3%83%B3",
+    "latLng": [
+      40.5,
+      47.5
+    ]
+  },
+  {
+    "code": "af",
+    "numericCode": "004",
+    "name": "アフガニスタン",
+    "reading": "あふがにすたん",
+    "englishName": "Afghanistan",
+    "region": "asia",
+    "capital": "Kabul",
+    "capitalReading": "kabul",
+    "areaKm2": 652230,
+    "population": 37172386,
+    "currency": "Afghan afghani（AFN）",
+    "languages": [
+      "Dari",
+      "Pashto",
+      "Turkmen"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%95%E3%82%AC%E3%83%8B%E3%82%B9%E3%82%BF%E3%83%B3",
+    "latLng": [
+      33,
+      65
+    ]
+  },
+  {
+    "code": "us",
+    "numericCode": "840",
+    "name": "アメリカ",
+    "reading": "あめりか",
+    "englishName": "United States",
+    "region": "north-america",
+    "capital": "Washington D.C.",
+    "capitalReading": "washington d.c.",
+    "areaKm2": 9372610,
+    "population": 334900000,
+    "currency": "アメリカドル（USD）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB",
+    "latLng": [
+      38,
+      -97
+    ]
+  },
+  {
+    "code": "ae",
+    "numericCode": "784",
+    "name": "アラブ首長国連邦",
+    "reading": "あらぶしゅちょうこくれんぽう",
+    "englishName": "United Arab Emirates",
+    "region": "asia",
+    "capital": "アブダビ",
+    "capitalReading": "あぶだび",
+    "areaKm2": 83600,
+    "population": 9630959,
+    "currency": "ディルハム（AED）",
+    "languages": [
+      "アラビア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A9%E3%83%96%E9%A6%96%E9%95%B7%E5%9B%BD%E9%80%A3%E9%82%A6",
+    "latLng": [
+      24,
+      54
+    ]
+  },
+  {
+    "code": "dz",
+    "numericCode": "012",
+    "name": "アルジェリア",
+    "reading": "あるじぇりあ",
+    "englishName": "Algeria",
+    "region": "africa",
+    "capital": "Algiers",
+    "capitalReading": "algiers",
+    "areaKm2": 2381741,
+    "population": 42228429,
+    "currency": "Algerian dinar（DZD）",
+    "languages": [
+      "アラビア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%82%B8%E3%82%A7%E3%83%AA%E3%82%A2",
+    "latLng": [
+      28,
+      3
+    ]
+  },
+  {
+    "code": "ar",
+    "numericCode": "032",
+    "name": "アルゼンチン",
+    "reading": "あるぜんちん",
+    "englishName": "Argentina",
+    "region": "south-america",
+    "capital": "ブエノスアイレス",
+    "capitalReading": "ぶえのすあいれす",
+    "areaKm2": 2780400,
+    "population": 44494502,
+    "currency": "アルゼンチンペソ（ARS）",
+    "languages": [
+      "Guaraní",
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "コーヒー・フルーツ",
+      "情熱的な音楽とスポーツ"
+    ],
+    "summary": "{南米|なんべい}にある{国|くに}。{山|やま}や{森|もり}の{大自然|だいしぜん}と、サッカーなどのスポーツが{人気|にんき}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%82%BC%E3%83%B3%E3%83%81%E3%83%B3",
+    "latLng": [
+      -34,
+      -64
+    ]
+  },
+  {
+    "code": "al",
+    "numericCode": "008",
+    "name": "アルバニア",
+    "reading": "あるばにあ",
+    "englishName": "Albania",
+    "region": "europe",
+    "capital": "Tirana",
+    "capitalReading": "tirana",
+    "areaKm2": 28748,
+    "population": 2866376,
+    "currency": "Albanian lek（ALL）",
+    "languages": [
+      "アルバニア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%90%E3%83%8B%E3%82%A2",
+    "latLng": [
+      41,
+      20
+    ]
+  },
+  {
+    "code": "am",
+    "numericCode": "051",
+    "name": "アルメニア",
+    "reading": "あるめにあ",
+    "englishName": "Armenia",
+    "region": "asia",
+    "capital": "Yerevan",
+    "capitalReading": "yerevan",
+    "areaKm2": 29743,
+    "population": 2951776,
+    "currency": "Armenian dram（AMD）",
+    "languages": [
+      "アルメニア語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%A1%E3%83%8B%E3%82%A2",
+    "latLng": [
+      40,
+      45
+    ]
+  },
+  {
+    "code": "ao",
+    "numericCode": "024",
+    "name": "アンゴラ",
+    "reading": "あんごら",
+    "englishName": "Angola",
+    "region": "africa",
+    "capital": "Luanda",
+    "capitalReading": "luanda",
+    "areaKm2": 1246700,
+    "population": 30809762,
+    "currency": "Angolan kwanza（AOA）",
+    "languages": [
+      "ポルトガル語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%82%B4%E3%83%A9",
+    "latLng": [
+      -12.5,
+      18.5
+    ]
+  },
+  {
+    "code": "ag",
+    "numericCode": "028",
+    "name": "アンティグア・バーブーダ",
+    "reading": "あんてぃぐあばーぶーだ",
+    "englishName": "Antigua and Barbuda",
+    "region": "north-america",
+    "capital": "Saint John's",
+    "capitalReading": "saint john's",
+    "areaKm2": 442,
+    "population": 94000,
+    "currency": "Eastern Caribbean dollar（XCD）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%82%B0%E3%82%A2%E3%83%BB%E3%83%90%E3%83%BC%E3%83%96%E3%83%BC%E3%83%80",
+    "latLng": [
+      17.05,
+      -61.8
+    ]
+  },
+  {
+    "code": "ad",
+    "numericCode": "020",
+    "name": "アンドラ",
+    "reading": "あんどら",
+    "englishName": "Andorra",
+    "region": "europe",
+    "capital": "Andorra la Vella",
+    "capitalReading": "andorra la vella",
+    "areaKm2": 468,
+    "population": 77006,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "カタルーニャ語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%89%E3%83%A9",
+    "latLng": [
+      42.5,
+      1.5
+    ]
+  },
+  {
+    "code": "ye",
+    "numericCode": "887",
+    "name": "イエメン",
+    "reading": "いえめん",
+    "englishName": "Yemen",
+    "region": "asia",
+    "capital": "Sana'a",
+    "capitalReading": "sana'a",
+    "areaKm2": 527968,
+    "population": 28498687,
+    "currency": "Yemeni rial（YER）",
+    "languages": [
+      "アラビア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%A8%E3%83%A1%E3%83%B3",
+    "latLng": [
+      15,
+      48
+    ]
+  },
+  {
+    "code": "gb",
+    "numericCode": "826",
+    "name": "イギリス",
+    "reading": "いぎりす",
+    "englishName": "United Kingdom",
+    "region": "europe",
+    "capital": "ロンドン",
+    "capitalReading": "ろんどん",
+    "areaKm2": 242900,
+    "population": 67800000,
+    "currency": "ポンド（GBP）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%AE%E3%83%AA%E3%82%B9",
+    "latLng": [
+      54,
+      -2
+    ]
+  },
+  {
+    "code": "il",
+    "numericCode": "376",
+    "name": "イスラエル",
+    "reading": "いすらえる",
+    "englishName": "Israel",
+    "region": "asia",
+    "capital": "Jerusalem",
+    "capitalReading": "jerusalem",
+    "areaKm2": 20770,
+    "population": 8882800,
+    "currency": "Israeli new shekel（ILS）",
+    "languages": [
+      "アラビア語",
+      "ヘブライ語"
+    ],
+    "religions": [
+      "ユダヤ教",
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%B9%E3%83%A9%E3%82%A8%E3%83%AB",
+    "latLng": [
+      31.47,
+      35.13
+    ]
+  },
+  {
+    "code": "it",
+    "numericCode": "380",
+    "name": "イタリア",
+    "reading": "いたりあ",
+    "englishName": "Italy",
+    "region": "europe",
+    "capital": "ローマ",
+    "capitalReading": "ろーま",
+    "areaKm2": 301336,
+    "population": 60421760,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "イタリア語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2",
+    "latLng": [
+      42.83,
+      12.83
+    ]
+  },
+  {
+    "code": "iq",
+    "numericCode": "368",
+    "name": "イラク",
+    "reading": "いらく",
+    "englishName": "Iraq",
+    "region": "asia",
+    "capital": "Baghdad",
+    "capitalReading": "baghdad",
+    "areaKm2": 438317,
+    "population": 38433600,
+    "currency": "Iraqi dinar（IQD）",
+    "languages": [
+      "アラビア語",
+      "Aramaic",
+      "Sorani"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%A9%E3%82%AF",
+    "latLng": [
+      33,
+      44
+    ]
+  },
+  {
+    "code": "ir",
+    "numericCode": "364",
+    "name": "イラン",
+    "reading": "いらん",
+    "englishName": "Iran",
+    "region": "asia",
+    "capital": "テヘラン",
+    "capitalReading": "てへらん",
+    "areaKm2": 1648195,
+    "population": 89200000,
+    "currency": "イランリアル（IRR）",
+    "languages": [
+      "Persian (Farsi)"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%A9%E3%83%B3",
+    "latLng": [
+      32,
+      53
+    ]
+  },
+  {
+    "code": "in",
+    "numericCode": "356",
+    "name": "インド",
+    "reading": "いんど",
+    "englishName": "India",
+    "region": "asia",
+    "capital": "ニューデリー",
+    "capitalReading": "にゅーでりー",
+    "areaKm2": 3287590,
+    "population": 1352617328,
+    "currency": "インドルピー（INR）",
+    "languages": [
+      "英語",
+      "ヒンディー語",
+      "タミル語"
+    ],
+    "religions": [
+      "ヒンドゥー教",
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%89",
+    "latLng": [
+      20,
+      77
+    ]
+  },
+  {
+    "code": "id",
+    "numericCode": "360",
+    "name": "インドネシア",
+    "reading": "いんどねしあ",
+    "englishName": "Indonesia",
+    "region": "asia",
+    "capital": "ジャカルタ",
+    "capitalReading": "じゃかるた",
+    "areaKm2": 1904569,
+    "population": 267663435,
+    "currency": "ルピア（IDR）",
+    "languages": [
+      "インドネシア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2",
+    "latLng": [
+      -5,
+      120
+    ]
+  },
+  {
+    "code": "ug",
+    "numericCode": "800",
+    "name": "ウガンダ",
+    "reading": "うがんだ",
+    "englishName": "Uganda",
+    "region": "africa",
+    "capital": "Kampala",
+    "capitalReading": "kampala",
+    "areaKm2": 241550,
+    "population": 42723139,
+    "currency": "Ugandan shilling（UGX）",
+    "languages": [
+      "英語",
+      "スワヒリ語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%AC%E3%83%B3%E3%83%80",
+    "latLng": [
+      1,
+      32
+    ]
+  },
+  {
+    "code": "ua",
+    "numericCode": "804",
+    "name": "ウクライナ",
+    "reading": "うくらいな",
+    "englishName": "Ukraine",
+    "region": "europe",
+    "capital": "キーウ",
+    "capitalReading": "きーう",
+    "areaKm2": 603500,
+    "population": 44622516,
+    "currency": "Ukrainian hryvnia（UAH）",
+    "languages": [
+      "ウクライナ語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%8A",
+    "latLng": [
+      49,
+      32
+    ]
+  },
+  {
+    "code": "uz",
+    "numericCode": "860",
+    "name": "ウズベキスタン",
+    "reading": "うずべきすたん",
+    "englishName": "Uzbekistan",
+    "region": "asia",
+    "capital": "Tashkent",
+    "capitalReading": "tashkent",
+    "areaKm2": 447400,
+    "population": 32955400,
+    "currency": "Uzbekistani soʻm（UZS）",
+    "languages": [
+      "ロシア語",
+      "ウズベク語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%BA%E3%83%99%E3%82%AD%E3%82%B9%E3%82%BF%E3%83%B3",
+    "latLng": [
+      41,
+      64
+    ]
+  },
+  {
+    "code": "uy",
+    "numericCode": "858",
+    "name": "ウルグアイ",
+    "reading": "うるぐあい",
+    "englishName": "Uruguay",
+    "region": "south-america",
+    "capital": "モンテビデオ",
+    "capitalReading": "もんてびでお",
+    "areaKm2": 181034,
+    "population": 3449299,
+    "currency": "ウルグアイペソ（UYU）",
+    "languages": [
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "コーヒー・フルーツ",
+      "情熱的な音楽とスポーツ"
+    ],
+    "summary": "{南米|なんべい}にある{国|くに}。{山|やま}や{森|もり}の{大自然|だいしぜん}と、サッカーなどのスポーツが{人気|にんき}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%AB%E3%82%B0%E3%82%A2%E3%82%A4",
+    "latLng": [
+      -33,
+      -56
+    ]
+  },
+  {
+    "code": "ec",
+    "numericCode": "218",
+    "name": "エクアドル",
+    "reading": "えくあどる",
+    "englishName": "Ecuador",
+    "region": "south-america",
+    "capital": "キト",
+    "capitalReading": "きと",
+    "areaKm2": 276841,
+    "population": 17084357,
+    "currency": "アメリカドル（USD）",
+    "languages": [
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "コーヒー・フルーツ",
+      "情熱的な音楽とスポーツ"
+    ],
+    "summary": "{南米|なんべい}にある{国|くに}。{山|やま}や{森|もり}の{大自然|だいしぜん}と、サッカーなどのスポーツが{人気|にんき}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%AF%E3%82%A2%E3%83%89%E3%83%AB",
+    "latLng": [
+      -2,
+      -77.5
+    ]
+  },
+  {
+    "code": "eg",
+    "numericCode": "818",
+    "name": "エジプト",
+    "reading": "えじぷと",
+    "englishName": "Egypt",
+    "region": "africa",
+    "capital": "カイロ",
+    "capitalReading": "かいろ",
+    "areaKm2": 1002450,
+    "population": 98423595,
+    "currency": "エジプトポンド（EGP）",
+    "languages": [
+      "アラビア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B8%E3%83%97%E3%83%88",
+    "latLng": [
+      27,
+      30
+    ]
+  },
+  {
+    "code": "ee",
+    "numericCode": "233",
+    "name": "エストニア",
+    "reading": "えすとにあ",
+    "englishName": "Estonia",
+    "region": "europe",
+    "capital": "Tallinn",
+    "capitalReading": "tallinn",
+    "areaKm2": 45227,
+    "population": 1321977,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "エストニア語"
+    ],
+    "religions": [
+      "キリスト教・イスラム教など"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B9%E3%83%88%E3%83%8B%E3%82%A2",
+    "latLng": [
+      59,
+      26
+    ]
+  },
+  {
+    "code": "sz",
+    "numericCode": "748",
+    "name": "エスワティニ",
+    "reading": "えすわてぃに",
+    "englishName": "Eswatini",
+    "region": "africa",
+    "capital": "Lobamba",
+    "capitalReading": "lobamba",
+    "areaKm2": 17364,
+    "population": 1200000,
+    "currency": "Swazi lilangeni（SZL）",
+    "languages": [
+      "英語",
+      "Swazi"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B9%E3%83%AF%E3%83%86%E3%82%A3%E3%83%8B",
+    "latLng": [
+      -26.5,
+      31.5
+    ]
+  },
+  {
+    "code": "et",
+    "numericCode": "231",
+    "name": "エチオピア",
+    "reading": "えちおぴあ",
+    "englishName": "Ethiopia",
+    "region": "africa",
+    "capital": "Addis Ababa",
+    "capitalReading": "addis ababa",
+    "areaKm2": 1104300,
+    "population": 109224559,
+    "currency": "Ethiopian birr（ETB）",
+    "languages": [
+      "アムハラ語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%81%E3%82%AA%E3%83%94%E3%82%A2",
+    "latLng": [
+      8,
+      38
+    ]
+  },
+  {
+    "code": "er",
+    "numericCode": "232",
+    "name": "エリトリア",
+    "reading": "えりとりあ",
+    "englishName": "Eritrea",
+    "region": "africa",
+    "capital": "Asmara",
+    "capitalReading": "asmara",
+    "areaKm2": 117600,
+    "population": 6213972,
+    "currency": "Eritrean nakfa（ERN）",
+    "languages": [
+      "アラビア語",
+      "英語",
+      "Tigrinya"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AA%E3%83%88%E3%83%AA%E3%82%A2",
+    "latLng": [
+      15,
+      39
+    ]
+  },
+  {
+    "code": "sv",
+    "numericCode": "222",
+    "name": "エルサルバドル",
+    "reading": "えるさるばどる",
+    "englishName": "El Salvador",
+    "region": "north-america",
+    "capital": "San Salvador",
+    "capitalReading": "san salvador",
+    "areaKm2": 21041,
+    "population": 6420744,
+    "currency": "アメリカドル（USD）",
+    "languages": [
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AB%E3%82%B5%E3%83%AB%E3%83%90%E3%83%89%E3%83%AB",
+    "latLng": [
+      13.83,
+      -88.92
+    ]
+  },
+  {
+    "code": "au",
+    "numericCode": "036",
+    "name": "オーストラリア",
+    "reading": "おーすとらりあ",
+    "englishName": "Australia",
+    "region": "oceania",
+    "capital": "キャンベラ",
+    "capitalReading": "きゃんべら",
+    "areaKm2": 7692024,
+    "population": 24982688,
+    "currency": "オーストラリアドル（AUD）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "青い海とサンゴ礁",
+      "独自の自然・動物"
+    ],
+    "summary": "オセアニアにある{国|くに}。うつくしい{海|うみ}と{島|しま}ぐにの{自然|しぜん}がひろがります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%AA%E3%82%A2",
+    "latLng": [
+      -27,
+      133
+    ]
+  },
+  {
+    "code": "at",
+    "numericCode": "040",
+    "name": "オーストリア",
+    "reading": "おーすとりあ",
+    "englishName": "Austria",
+    "region": "europe",
+    "capital": "ウィーン",
+    "capitalReading": "うぃーん",
+    "areaKm2": 83871,
+    "population": 8840521,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "Austro-Bavarian German"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%82%A2",
+    "latLng": [
+      47.33,
+      13.33
+    ]
+  },
+  {
+    "code": "om",
+    "numericCode": "512",
+    "name": "オマーン",
+    "reading": "おまーん",
+    "englishName": "Oman",
+    "region": "asia",
+    "capital": "Muscat",
+    "capitalReading": "muscat",
+    "areaKm2": 309500,
+    "population": 4829483,
+    "currency": "Omani rial（OMR）",
+    "languages": [
+      "アラビア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%9E%E3%83%BC%E3%83%B3",
+    "latLng": [
+      21,
+      57
+    ]
+  },
+  {
+    "code": "nl",
+    "numericCode": "528",
+    "name": "オランダ",
+    "reading": "おらんだ",
+    "englishName": "Netherlands",
+    "region": "europe",
+    "capital": "アムステルダム",
+    "capitalReading": "あむすてるだむ",
+    "areaKm2": 41850,
+    "population": 17231624,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "オランダ語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80",
+    "latLng": [
+      52.5,
+      5.75
+    ]
+  },
+  {
+    "code": "gh",
+    "numericCode": "288",
+    "name": "ガーナ",
+    "reading": "がーな",
+    "englishName": "Ghana",
+    "region": "africa",
+    "capital": "アクラ",
+    "capitalReading": "あくら",
+    "areaKm2": 238533,
+    "population": 29767108,
+    "currency": "セディ（GHS）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%BC%E3%83%8A",
+    "latLng": [
+      8,
+      -2
+    ]
+  },
+  {
+    "code": "cv",
+    "numericCode": "132",
+    "name": "カーボベルデ",
+    "reading": "かーぼべるで",
+    "englishName": "Cape Verde",
+    "region": "africa",
+    "capital": "Praia",
+    "capitalReading": "praia",
+    "areaKm2": 4033,
+    "population": 598000,
+    "currency": "Cape Verdean escudo（CVE）",
+    "languages": [
+      "ポルトガル語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%9C%E3%83%99%E3%83%AB%E3%83%87",
+    "latLng": [
+      16,
+      -24
+    ]
+  },
+  {
+    "code": "gy",
+    "numericCode": "328",
+    "name": "ガイアナ",
+    "reading": "がいあな",
+    "englishName": "Guyana",
+    "region": "south-america",
+    "capital": "Georgetown",
+    "capitalReading": "georgetown",
+    "areaKm2": 214969,
+    "population": 779004,
+    "currency": "Guyanese dollar（GYD）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "コーヒー・フルーツ",
+      "情熱的な音楽とスポーツ"
+    ],
+    "summary": "{南米|なんべい}にある{国|くに}。{山|やま}や{森|もり}の{大自然|だいしぜん}と、サッカーなどのスポーツが{人気|にんき}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%82%A4%E3%82%A2%E3%83%8A",
+    "latLng": [
+      5,
+      -59
+    ]
+  },
+  {
+    "code": "kz",
+    "numericCode": "398",
+    "name": "カザフスタン",
+    "reading": "かざふすたん",
+    "englishName": "Kazakhstan",
+    "region": "asia",
+    "capital": "Astana",
+    "capitalReading": "astana",
+    "areaKm2": 2724900,
+    "population": 18272430,
+    "currency": "Kazakhstani tenge（KZT）",
+    "languages": [
+      "カザフ語",
+      "ロシア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%B6%E3%83%95%E3%82%B9%E3%82%BF%E3%83%B3",
+    "latLng": [
+      48,
+      68
+    ]
+  },
+  {
+    "code": "qa",
+    "numericCode": "634",
+    "name": "カタール",
+    "reading": "かたーる",
+    "englishName": "Qatar",
+    "region": "asia",
+    "capital": "ドーハ",
+    "capitalReading": "どーは",
+    "areaKm2": 11586,
+    "population": 2781677,
+    "currency": "カタールリヤル（QAR）",
+    "languages": [
+      "アラビア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%BF%E3%83%BC%E3%83%AB",
+    "latLng": [
+      25.5,
+      51.25
+    ]
+  },
+  {
+    "code": "ca",
+    "numericCode": "124",
+    "name": "カナダ",
+    "reading": "かなだ",
+    "englishName": "Canada",
+    "region": "north-america",
+    "capital": "オタワ",
+    "capitalReading": "おたわ",
+    "areaKm2": 9984670,
+    "population": 37057765,
+    "currency": "カナダドル（CAD）",
+    "languages": [
+      "英語",
+      "フランス語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%8A%E3%83%80",
+    "latLng": [
+      60,
+      -95
+    ]
+  },
+  {
+    "code": "ga",
+    "numericCode": "266",
+    "name": "ガボン",
+    "reading": "がぼん",
+    "englishName": "Gabon",
+    "region": "africa",
+    "capital": "Libreville",
+    "capitalReading": "libreville",
+    "areaKm2": 267668,
+    "population": 2119275,
+    "currency": "CFAフラン（XAF）",
+    "languages": [
+      "フランス語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%9C%E3%83%B3",
+    "latLng": [
+      -1,
+      11.75
+    ]
+  },
+  {
+    "code": "cm",
+    "numericCode": "120",
+    "name": "カメルーン",
+    "reading": "かめるーん",
+    "englishName": "Cameroon",
+    "region": "africa",
+    "capital": "ヤウンデ",
+    "capitalReading": "やうんで",
+    "areaKm2": 475442,
+    "population": 25216237,
+    "currency": "CFAフラン（XAF）",
+    "languages": [
+      "英語",
+      "フランス語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%A1%E3%83%AB%E3%83%BC%E3%83%B3",
+    "latLng": [
+      6,
+      12
+    ]
+  },
+  {
+    "code": "kr",
+    "numericCode": "410",
+    "name": "韓国",
+    "reading": "かんこく",
+    "englishName": "South Korea",
+    "region": "asia",
+    "capital": "ソウル",
+    "capitalReading": "そうる",
+    "areaKm2": 100210,
+    "population": 51700000,
+    "currency": "ウォン（KRW）",
+    "languages": [
+      "韓国語"
+    ],
+    "religions": [
+      "無宗教・いろいろ",
+      "キリスト教",
+      "仏教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E9%9F%93%E5%9B%BD",
+    "latLng": [
+      37,
+      127.5
+    ]
+  },
+  {
+    "code": "gm",
+    "numericCode": "270",
+    "name": "ガンビア",
+    "reading": "がんびあ",
+    "englishName": "Gambia",
+    "region": "africa",
+    "capital": "Banjul",
+    "capitalReading": "banjul",
+    "areaKm2": 10689,
+    "population": 2770000,
+    "currency": "dalasi（GMD）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%B3%E3%83%93%E3%82%A2",
+    "latLng": [
+      13.47,
+      -16.57
+    ]
+  },
+  {
+    "code": "kh",
+    "numericCode": "116",
+    "name": "カンボジア",
+    "reading": "かんぼじあ",
+    "englishName": "Cambodia",
+    "region": "asia",
+    "capital": "Phnom Penh",
+    "capitalReading": "phnom penh",
+    "areaKm2": 181035,
+    "population": 16249798,
+    "currency": "Cambodian riel（KHR）",
+    "languages": [
+      "クメール語"
+    ],
+    "religions": [
+      "仏教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%B3%E3%83%9C%E3%82%B8%E3%82%A2",
+    "latLng": [
+      13,
+      105
+    ]
+  },
+  {
+    "code": "kp",
+    "numericCode": "408",
+    "name": "北朝鮮",
+    "reading": "きたちょうせん",
+    "englishName": "North Korea",
+    "region": "asia",
+    "capital": "平壌",
+    "capitalReading": "ぴょんやん",
+    "areaKm2": 120538,
+    "population": 26100000,
+    "currency": "North Korean won（KPW）",
+    "languages": [
+      "韓国語"
+    ],
+    "religions": [
+      "キリスト教・イスラム教など"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%9C%9D%E9%AE%AE",
+    "latLng": [
+      40,
+      127
+    ]
+  },
+  {
+    "code": "mk",
+    "numericCode": "807",
+    "name": "北マケドニア",
+    "reading": "きたまけどにあ",
+    "englishName": "North Macedonia",
+    "region": "europe",
+    "capital": "Skopje",
+    "capitalReading": "skopje",
+    "areaKm2": 25713,
+    "population": 1830000,
+    "currency": "denar（MKD）",
+    "languages": [
+      "マケドニア語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E3%83%9E%E3%82%B1%E3%83%89%E3%83%8B%E3%82%A2",
+    "latLng": [
+      41.83,
+      22
+    ]
+  },
+  {
+    "code": "gn",
+    "numericCode": "324",
+    "name": "ギニア",
+    "reading": "ぎにあ",
+    "englishName": "Guinea",
+    "region": "africa",
+    "capital": "Conakry",
+    "capitalReading": "conakry",
+    "areaKm2": 245857,
+    "population": 12414318,
+    "currency": "Guinean franc（GNF）",
+    "languages": [
+      "フランス語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AE%E3%83%8B%E3%82%A2",
+    "latLng": [
+      11,
+      -10
+    ]
+  },
+  {
+    "code": "gw",
+    "numericCode": "624",
+    "name": "ギニアビサウ",
+    "reading": "ぎにあびさう",
+    "englishName": "Guinea-Bissau",
+    "region": "africa",
+    "capital": "Bissau",
+    "capitalReading": "bissau",
+    "areaKm2": 36125,
+    "population": 1874309,
+    "currency": "CFAフラン（XOF）",
+    "languages": [
+      "ポルトガル語",
+      "Upper Guinea Creole"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AE%E3%83%8B%E3%82%A2%E3%83%93%E3%82%B5%E3%82%A6",
+    "latLng": [
+      12,
+      -15
+    ]
+  },
+  {
+    "code": "cy",
+    "numericCode": "196",
+    "name": "キプロス",
+    "reading": "きぷろす",
+    "englishName": "Cyprus",
+    "region": "europe",
+    "capital": "Nicosia",
+    "capitalReading": "nicosia",
+    "areaKm2": 9251,
+    "population": 1189265,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "ギリシャ語",
+      "トルコ語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%97%E3%83%AD%E3%82%B9",
+    "latLng": [
+      35,
+      33
+    ]
+  },
+  {
+    "code": "cu",
+    "numericCode": "192",
+    "name": "キューバ",
+    "reading": "きゅーば",
+    "englishName": "Cuba",
+    "region": "north-america",
+    "capital": "Havana",
+    "capitalReading": "havana",
+    "areaKm2": 109884,
+    "population": 11338138,
+    "currency": "Cuban peso（CUP）",
+    "languages": [
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%90",
+    "latLng": [
+      21.5,
+      -80
+    ]
+  },
+  {
+    "code": "gr",
+    "numericCode": "300",
+    "name": "ギリシャ",
+    "reading": "ぎりしゃ",
+    "englishName": "Greece",
+    "region": "europe",
+    "capital": "アテネ",
+    "capitalReading": "あてね",
+    "areaKm2": 131990,
+    "population": 10731726,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "ギリシャ語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AE%E3%83%AA%E3%82%B7%E3%83%A3",
+    "latLng": [
+      39,
+      22
+    ]
+  },
+  {
+    "code": "ki",
+    "numericCode": "296",
+    "name": "キリバス",
+    "reading": "きりばす",
+    "englishName": "Kiribati",
+    "region": "oceania",
+    "capital": "South Tarawa",
+    "capitalReading": "south tarawa",
+    "areaKm2": 811,
+    "population": 115847,
+    "currency": "オーストラリアドル（AUD）",
+    "languages": [
+      "英語",
+      "Gilbertese"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "青い海とサンゴ礁",
+      "独自の自然・動物"
+    ],
+    "summary": "オセアニアにある{国|くに}。うつくしい{海|うみ}と{島|しま}ぐにの{自然|しぜん}がひろがります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%AA%E3%83%90%E3%82%B9",
+    "latLng": [
+      1.42,
+      173
+    ]
+  },
+  {
+    "code": "kg",
+    "numericCode": "417",
+    "name": "キルギス",
+    "reading": "きるぎす",
+    "englishName": "Kyrgyzstan",
+    "region": "asia",
+    "capital": "Bishkek",
+    "capitalReading": "bishkek",
+    "areaKm2": 199951,
+    "population": 6322800,
+    "currency": "Kyrgyzstani som（KGS）",
+    "languages": [
+      "Kyrgyz",
+      "ロシア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%AB%E3%82%AE%E3%82%B9",
+    "latLng": [
+      41,
+      75
+    ]
+  },
+  {
+    "code": "gt",
+    "numericCode": "320",
+    "name": "グアテマラ",
+    "reading": "ぐあてまら",
+    "englishName": "Guatemala",
+    "region": "north-america",
+    "capital": "Guatemala City",
+    "capitalReading": "guatemala city",
+    "areaKm2": 108889,
+    "population": 17247807,
+    "currency": "Guatemalan quetzal（GTQ）",
+    "languages": [
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%82%A2%E3%83%86%E3%83%9E%E3%83%A9",
+    "latLng": [
+      15.5,
+      -90.25
+    ]
+  },
+  {
+    "code": "kw",
+    "numericCode": "414",
+    "name": "クウェート",
+    "reading": "くうぇーと",
+    "englishName": "Kuwait",
+    "region": "asia",
+    "capital": "Kuwait City",
+    "capitalReading": "kuwait city",
+    "areaKm2": 17818,
+    "population": 4137309,
+    "currency": "Kuwaiti dinar（KWD）",
+    "languages": [
+      "アラビア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A6%E3%82%A7%E3%83%BC%E3%83%88",
+    "latLng": [
+      29.5,
+      45.75
+    ]
+  },
+  {
+    "code": "gd",
+    "numericCode": "308",
+    "name": "グレナダ",
+    "reading": "ぐれなだ",
+    "englishName": "Grenada",
+    "region": "north-america",
+    "capital": "St. George's",
+    "capitalReading": "st. george's",
+    "areaKm2": 344,
+    "population": 111454,
+    "currency": "Eastern Caribbean dollar（XCD）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AC%E3%83%8A%E3%83%80",
+    "latLng": [
+      12.12,
+      -61.67
+    ]
+  },
+  {
+    "code": "hr",
+    "numericCode": "191",
+    "name": "クロアチア",
+    "reading": "くろあちあ",
+    "englishName": "Croatia",
+    "region": "europe",
+    "capital": "ザグレブ",
+    "capitalReading": "ざぐれぶ",
+    "areaKm2": 56594,
+    "population": 4087843,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "クロアチア語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AD%E3%82%A2%E3%83%81%E3%82%A2",
+    "latLng": [
+      45.17,
+      15.5
+    ]
+  },
+  {
+    "code": "ke",
+    "numericCode": "404",
+    "name": "ケニア",
+    "reading": "けにあ",
+    "englishName": "Kenya",
+    "region": "africa",
+    "capital": "ナイロビ",
+    "capitalReading": "ないろび",
+    "areaKm2": 580367,
+    "population": 51393010,
+    "currency": "Kenyan shilling（KES）",
+    "languages": [
+      "英語",
+      "スワヒリ語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%83%8B%E3%82%A2",
+    "latLng": [
+      1,
+      38
+    ]
+  },
+  {
+    "code": "ci",
+    "numericCode": "384",
+    "name": "コートジボワール",
+    "reading": "こーとじぼわーる",
+    "englishName": "Ivory Coast",
+    "region": "africa",
+    "capital": "ヤムスクロ",
+    "capitalReading": "やむすくろ",
+    "areaKm2": 322463,
+    "population": 28900000,
+    "currency": "CFAフラン（XOF）",
+    "languages": [
+      "フランス語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%BC%E3%83%88%E3%82%B8%E3%83%9C%E3%83%AF%E3%83%BC%E3%83%AB",
+    "latLng": [
+      8,
+      -5
+    ]
+  },
+  {
+    "code": "cr",
+    "numericCode": "188",
+    "name": "コスタリカ",
+    "reading": "こすたりか",
+    "englishName": "Costa Rica",
+    "region": "north-america",
+    "capital": "San José",
+    "capitalReading": "san josé",
+    "areaKm2": 51100,
+    "population": 4999441,
+    "currency": "Costa Rican colón（CRC）",
+    "languages": [
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%B9%E3%82%BF%E3%83%AA%E3%82%AB",
+    "latLng": [
+      10,
+      -84
+    ]
+  },
+  {
+    "code": "xk",
+    "numericCode": "",
+    "name": "コソボ",
+    "reading": "こそぼ",
+    "englishName": "Kosovo",
+    "region": "europe",
+    "capital": "Pristina",
+    "capitalReading": "pristina",
+    "areaKm2": 10908,
+    "population": 1800000,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "アルバニア語",
+      "セルビア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%BD%E3%83%9C",
+    "latLng": [
+      42.67,
+      21.17
+    ]
+  },
+  {
+    "code": "km",
+    "numericCode": "174",
+    "name": "コモロ",
+    "reading": "こもろ",
+    "englishName": "Comoros",
+    "region": "africa",
+    "capital": "Moroni",
+    "capitalReading": "moroni",
+    "areaKm2": 1862,
+    "population": 832322,
+    "currency": "Comorian franc（KMF）",
+    "languages": [
+      "アラビア語",
+      "フランス語",
+      "Comorian"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%A2%E3%83%AD",
+    "latLng": [
+      -12.17,
+      44.25
+    ]
+  },
+  {
+    "code": "co",
+    "numericCode": "170",
+    "name": "コロンビア",
+    "reading": "ころんびあ",
+    "englishName": "Colombia",
+    "region": "south-america",
+    "capital": "ボゴタ",
+    "capitalReading": "ぼごた",
+    "areaKm2": 1141748,
+    "population": 49648685,
+    "currency": "コロンビアペソ（COP）",
+    "languages": [
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "コーヒー・フルーツ",
+      "情熱的な音楽とスポーツ"
+    ],
+    "summary": "{南米|なんべい}にある{国|くに}。{山|やま}や{森|もり}の{大自然|だいしぜん}と、サッカーなどのスポーツが{人気|にんき}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%AD%E3%83%B3%E3%83%93%E3%82%A2",
+    "latLng": [
+      4,
+      -72
+    ]
+  },
+  {
+    "code": "cg",
+    "numericCode": "178",
+    "name": "コンゴ共和国",
+    "reading": "こんごきょうわこく",
+    "englishName": "Congo",
+    "region": "africa",
+    "capital": "Brazzaville",
+    "capitalReading": "brazzaville",
+    "areaKm2": 342000,
+    "population": 6100000,
+    "currency": "CFAフラン（XAF）",
+    "languages": [
+      "フランス語",
+      "Kikongo",
+      "Lingala"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%82%B4%E5%85%B1%E5%92%8C%E5%9B%BD",
+    "latLng": [
+      -1,
+      15
+    ]
+  },
+  {
+    "code": "cd",
+    "numericCode": "180",
+    "name": "コンゴ民主共和国",
+    "reading": "こんごみんしゅきょうわこく",
+    "englishName": "DR Congo",
+    "region": "africa",
+    "capital": "Kinshasa",
+    "capitalReading": "kinshasa",
+    "areaKm2": 2344858,
+    "population": 102000000,
+    "currency": "Congolese franc（CDF）",
+    "languages": [
+      "フランス語",
+      "Kikongo",
+      "Lingala"
+    ],
+    "religions": [
+      "キリスト教・イスラム教など"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%82%B4%E6%B0%91%E4%B8%BB%E5%85%B1%E5%92%8C%E5%9B%BD",
+    "latLng": [
+      0,
+      25
+    ]
+  },
+  {
+    "code": "sa",
+    "numericCode": "682",
+    "name": "サウジアラビア",
+    "reading": "さうじあらびあ",
+    "englishName": "Saudi Arabia",
+    "region": "asia",
+    "capital": "リヤド",
+    "capitalReading": "りやど",
+    "areaKm2": 2149690,
+    "population": 33699947,
+    "currency": "サウジリヤル（SAR）",
+    "languages": [
+      "アラビア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%A6%E3%82%B8%E3%82%A2%E3%83%A9%E3%83%93%E3%82%A2",
+    "latLng": [
+      25,
+      45
+    ]
+  },
+  {
+    "code": "ws",
+    "numericCode": "882",
+    "name": "サモア",
+    "reading": "さもあ",
+    "englishName": "Samoa",
+    "region": "oceania",
+    "capital": "Apia",
+    "capitalReading": "apia",
+    "areaKm2": 2842,
+    "population": 196130,
+    "currency": "Samoan tālā（WST）",
+    "languages": [
+      "英語",
+      "Samoan"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "青い海とサンゴ礁",
+      "独自の自然・動物"
+    ],
+    "summary": "オセアニアにある{国|くに}。うつくしい{海|うみ}と{島|しま}ぐにの{自然|しぜん}がひろがります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%A2%E3%82%A2",
+    "latLng": [
+      -13.58,
+      -172.33
+    ]
+  },
+  {
+    "code": "st",
+    "numericCode": "678",
+    "name": "サントメ・プリンシペ",
+    "reading": "さんとめぷりんしぺ",
+    "englishName": "São Tomé and Príncipe",
+    "region": "africa",
+    "capital": "São Tomé",
+    "capitalReading": "são tomé",
+    "areaKm2": 964,
+    "population": 231000,
+    "currency": "São Tomé and Príncipe dobra（STN）",
+    "languages": [
+      "ポルトガル語"
+    ],
+    "religions": [
+      "キリスト教・イスラム教など"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%83%88%E3%83%A1%E3%83%BB%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B7%E3%83%9A",
+    "latLng": [
+      1,
+      7
+    ]
+  },
+  {
+    "code": "zm",
+    "numericCode": "894",
+    "name": "ザンビア",
+    "reading": "ざんびあ",
+    "englishName": "Zambia",
+    "region": "africa",
+    "capital": "Lusaka",
+    "capitalReading": "lusaka",
+    "areaKm2": 752612,
+    "population": 17351822,
+    "currency": "Zambian kwacha（ZMW）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B6%E3%83%B3%E3%83%93%E3%82%A2",
+    "latLng": [
+      -15,
+      30
+    ]
+  },
+  {
+    "code": "sm",
+    "numericCode": "674",
+    "name": "サンマリノ",
+    "reading": "さんまりの",
+    "englishName": "San Marino",
+    "region": "europe",
+    "capital": "City of San Marino",
+    "capitalReading": "city of san marino",
+    "areaKm2": 61,
+    "population": 33785,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "イタリア語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%83%9E%E3%83%AA%E3%83%8E",
+    "latLng": [
+      43.77,
+      12.42
+    ]
+  },
+  {
+    "code": "sl",
+    "numericCode": "694",
+    "name": "シエラレオネ",
+    "reading": "しえられおね",
+    "englishName": "Sierra Leone",
+    "region": "africa",
+    "capital": "Freetown",
+    "capitalReading": "freetown",
+    "areaKm2": 71740,
+    "population": 7650154,
+    "currency": "Sierra Leonean leone（SLE）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%82%A8%E3%83%A9%E3%83%AC%E3%82%AA%E3%83%8D",
+    "latLng": [
+      8.5,
+      -11.5
+    ]
+  },
+  {
+    "code": "dj",
+    "numericCode": "262",
+    "name": "ジブチ",
+    "reading": "じぶち",
+    "englishName": "Djibouti",
+    "region": "africa",
+    "capital": "Djibouti",
+    "capitalReading": "djibouti",
+    "areaKm2": 23200,
+    "population": 958920,
+    "currency": "Djiboutian franc（DJF）",
+    "languages": [
+      "アラビア語",
+      "フランス語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%96%E3%83%81",
+    "latLng": [
+      11.5,
+      43
+    ]
+  },
+  {
+    "code": "jm",
+    "numericCode": "388",
+    "name": "ジャマイカ",
+    "reading": "じゃまいか",
+    "englishName": "Jamaica",
+    "region": "north-america",
+    "capital": "Kingston",
+    "capitalReading": "kingston",
+    "areaKm2": 10991,
+    "population": 2934855,
+    "currency": "Jamaican dollar（JMD）",
+    "languages": [
+      "英語",
+      "Jamaican Patois"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%9E%E3%82%A4%E3%82%AB",
+    "latLng": [
+      18.25,
+      -77.5
+    ]
+  },
+  {
+    "code": "ge",
+    "numericCode": "268",
+    "name": "ジョージア",
+    "reading": "じょーじあ",
+    "englishName": "Georgia",
+    "region": "asia",
+    "capital": "Tbilisi",
+    "capitalReading": "tbilisi",
+    "areaKm2": 69700,
+    "population": 3726549,
+    "currency": "lari（GEL）",
+    "languages": [
+      "ジョージア語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%82%A2",
+    "latLng": [
+      42,
+      43.5
+    ]
+  },
+  {
+    "code": "sy",
+    "numericCode": "760",
+    "name": "シリア",
+    "reading": "しりあ",
+    "englishName": "Syria",
+    "region": "asia",
+    "capital": "Damascus",
+    "capitalReading": "damascus",
+    "areaKm2": 185180,
+    "population": 23200000,
+    "currency": "Syrian pound（SYP）",
+    "languages": [
+      "アラビア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%AA%E3%82%A2",
+    "latLng": [
+      35,
+      38
+    ]
+  },
+  {
+    "code": "sg",
+    "numericCode": "702",
+    "name": "シンガポール",
+    "reading": "しんがぽーる",
+    "englishName": "Singapore",
+    "region": "asia",
+    "capital": "シンガポール",
+    "capitalReading": "しんがぽーる",
+    "areaKm2": 710,
+    "population": 5638676,
+    "currency": "シンガポールドル（SGD）",
+    "languages": [
+      "英語",
+      "マレー語",
+      "タミル語"
+    ],
+    "religions": [
+      "仏教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%B3%E3%82%AC%E3%83%9D%E3%83%BC%E3%83%AB",
+    "latLng": [
+      1.37,
+      103.8
+    ]
+  },
+  {
+    "code": "zw",
+    "numericCode": "716",
+    "name": "ジンバブエ",
+    "reading": "じんばぶえ",
+    "englishName": "Zimbabwe",
+    "region": "africa",
+    "capital": "Harare",
+    "capitalReading": "harare",
+    "areaKm2": 390757,
+    "population": 14439018,
+    "currency": "Botswana pula（BWP）",
+    "languages": [
+      "Chibarwe",
+      "英語",
+      "Kalanga"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%B3%E3%83%90%E3%83%96%E3%82%A8",
+    "latLng": [
+      -20,
+      30
+    ]
+  },
+  {
+    "code": "ch",
+    "numericCode": "756",
+    "name": "スイス",
+    "reading": "すいす",
+    "englishName": "Switzerland",
+    "region": "europe",
+    "capital": "ベルン",
+    "capitalReading": "べるん",
+    "areaKm2": 41284,
+    "population": 8513227,
+    "currency": "スイスフラン（CHF）",
+    "languages": [
+      "フランス語",
+      "Swiss German",
+      "イタリア語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%A4%E3%82%B9",
+    "latLng": [
+      47,
+      8
+    ]
+  },
+  {
+    "code": "se",
+    "numericCode": "752",
+    "name": "スウェーデン",
+    "reading": "すうぇーでん",
+    "englishName": "Sweden",
+    "region": "europe",
+    "capital": "ストックホルム",
+    "capitalReading": "すとっくほるむ",
+    "areaKm2": 450295,
+    "population": 10175214,
+    "currency": "スウェーデンクローナ（SEK）",
+    "languages": [
+      "スウェーデン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%A6%E3%82%A7%E3%83%BC%E3%83%87%E3%83%B3",
+    "latLng": [
+      62,
+      15
+    ]
+  },
+  {
+    "code": "sd",
+    "numericCode": "729",
+    "name": "スーダン",
+    "reading": "すーだん",
+    "englishName": "Sudan",
+    "region": "africa",
+    "capital": "Khartoum",
+    "capitalReading": "khartoum",
+    "areaKm2": 1886068,
+    "population": 41801533,
+    "currency": "Sudanese pound（SDG）",
+    "languages": [
+      "アラビア語",
+      "英語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%BC%E3%83%80%E3%83%B3",
+    "latLng": [
+      15,
+      30
+    ]
+  },
+  {
+    "code": "es",
+    "numericCode": "724",
+    "name": "スペイン",
+    "reading": "すぺいん",
+    "englishName": "Spain",
+    "region": "europe",
+    "capital": "マドリード",
+    "capitalReading": "まどりーど",
+    "areaKm2": 505992,
+    "population": 46796540,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3",
+    "latLng": [
+      40,
+      -4
+    ]
+  },
+  {
+    "code": "sr",
+    "numericCode": "740",
+    "name": "スリナム",
+    "reading": "すりなむ",
+    "englishName": "Suriname",
+    "region": "south-america",
+    "capital": "Paramaribo",
+    "capitalReading": "paramaribo",
+    "areaKm2": 163820,
+    "population": 575991,
+    "currency": "Surinamese dollar（SRD）",
+    "languages": [
+      "オランダ語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "コーヒー・フルーツ",
+      "情熱的な音楽とスポーツ"
+    ],
+    "summary": "{南米|なんべい}にある{国|くに}。{山|やま}や{森|もり}の{大自然|だいしぜん}と、サッカーなどのスポーツが{人気|にんき}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%AA%E3%83%8A%E3%83%A0",
+    "latLng": [
+      4,
+      -56
+    ]
+  },
+  {
+    "code": "lk",
+    "numericCode": "144",
+    "name": "スリランカ",
+    "reading": "すりらんか",
+    "englishName": "Sri Lanka",
+    "region": "asia",
+    "capital": "Colombo",
+    "capitalReading": "colombo",
+    "areaKm2": 65610,
+    "population": 21670000,
+    "currency": "Sri Lankan rupee（LKR）",
+    "languages": [
+      "シンハラ語",
+      "タミル語"
+    ],
+    "religions": [
+      "仏教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%AA%E3%83%A9%E3%83%B3%E3%82%AB",
+    "latLng": [
+      7,
+      81
+    ]
+  },
+  {
+    "code": "sk",
+    "numericCode": "703",
+    "name": "スロバキア",
+    "reading": "すろばきあ",
+    "englishName": "Slovakia",
+    "region": "europe",
+    "capital": "Bratislava",
+    "capitalReading": "bratislava",
+    "areaKm2": 49037,
+    "population": 5446771,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "スロバキア語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%AD%E3%83%90%E3%82%AD%E3%82%A2",
+    "latLng": [
+      48.67,
+      19.5
+    ]
+  },
+  {
+    "code": "si",
+    "numericCode": "705",
+    "name": "スロベニア",
+    "reading": "すろべにあ",
+    "englishName": "Slovenia",
+    "region": "europe",
+    "capital": "Ljubljana",
+    "capitalReading": "ljubljana",
+    "areaKm2": 20273,
+    "population": 2073894,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "Slovene"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%AD%E3%83%99%E3%83%8B%E3%82%A2",
+    "latLng": [
+      46.12,
+      14.82
+    ]
+  },
+  {
+    "code": "sc",
+    "numericCode": "690",
+    "name": "セーシェル",
+    "reading": "せーしぇる",
+    "englishName": "Seychelles",
+    "region": "africa",
+    "capital": "Victoria",
+    "capitalReading": "victoria",
+    "areaKm2": 452,
+    "population": 96762,
+    "currency": "Seychellois rupee（SCR）",
+    "languages": [
+      "Seychellois Creole",
+      "英語",
+      "フランス語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%BC%E3%82%B7%E3%82%A7%E3%83%AB",
+    "latLng": [
+      -4.58,
+      55.67
+    ]
+  },
+  {
+    "code": "gq",
+    "numericCode": "226",
+    "name": "赤道ギニア",
+    "reading": "せきどうぎにあ",
+    "englishName": "Equatorial Guinea",
+    "region": "africa",
+    "capital": "Ciudad de la Paz",
+    "capitalReading": "ciudad de la paz",
+    "areaKm2": 28051,
+    "population": 1308974,
+    "currency": "CFAフラン（XAF）",
+    "languages": [
+      "フランス語",
+      "ポルトガル語",
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E9%81%93%E3%82%AE%E3%83%8B%E3%82%A2",
+    "latLng": [
+      2,
+      10
+    ]
+  },
+  {
+    "code": "sn",
+    "numericCode": "686",
+    "name": "セネガル",
+    "reading": "せねがる",
+    "englishName": "Senegal",
+    "region": "africa",
+    "capital": "ダカール",
+    "capitalReading": "だかーる",
+    "areaKm2": 196722,
+    "population": 15854360,
+    "currency": "CFAフラン（XOF）",
+    "languages": [
+      "フランス語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%8D%E3%82%AC%E3%83%AB",
+    "latLng": [
+      14,
+      -14
+    ]
+  },
+  {
+    "code": "rs",
+    "numericCode": "688",
+    "name": "セルビア",
+    "reading": "せるびあ",
+    "englishName": "Serbia",
+    "region": "europe",
+    "capital": "ベオグラード",
+    "capitalReading": "べおぐらーど",
+    "areaKm2": 88361,
+    "population": 6963764,
+    "currency": "セルビアディナール（RSD）",
+    "languages": [
+      "セルビア語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%AB%E3%83%93%E3%82%A2",
+    "latLng": [
+      44,
+      21
+    ]
+  },
+  {
+    "code": "kn",
+    "numericCode": "659",
+    "name": "セントクリストファー・ネイビス",
+    "reading": "せんとくりすとふぁー・ねいびす",
+    "englishName": "Saint Kitts and Nevis",
+    "region": "north-america",
+    "capital": "Basseterre",
+    "capitalReading": "basseterre",
+    "areaKm2": 261,
+    "population": 47700,
+    "currency": "Eastern Caribbean dollar（XCD）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%B3%E3%83%88%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%88%E3%83%95%E3%82%A1%E3%83%BC%E3%83%BB%E3%83%8D%E3%82%A4%E3%83%93%E3%82%B9",
+    "latLng": [
+      17.33,
+      -62.75
+    ]
+  },
+  {
+    "code": "vc",
+    "numericCode": "670",
+    "name": "セントビンセント・グレナディーン",
+    "reading": "せんとびんせんとぐれなでぃーん",
+    "englishName": "Saint Vincent and the Grenadines",
+    "region": "north-america",
+    "capital": "Kingstown",
+    "capitalReading": "kingstown",
+    "areaKm2": 389,
+    "population": 103000,
+    "currency": "Eastern Caribbean dollar（XCD）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%B3%E3%83%88%E3%83%93%E3%83%B3%E3%82%BB%E3%83%B3%E3%83%88%E3%83%BB%E3%82%B0%E3%83%AC%E3%83%8A%E3%83%87%E3%82%A3%E3%83%BC%E3%83%B3",
+    "latLng": [
+      13.25,
+      -61.2
+    ]
+  },
+  {
+    "code": "lc",
+    "numericCode": "662",
+    "name": "セントルシア",
+    "reading": "せんとるしあ",
+    "englishName": "Saint Lucia",
+    "region": "north-america",
+    "capital": "Castries",
+    "capitalReading": "castries",
+    "areaKm2": 616,
+    "population": 180000,
+    "currency": "Eastern Caribbean dollar（XCD）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%B3%E3%83%88%E3%83%AB%E3%82%B7%E3%82%A2",
+    "latLng": [
+      13.88,
+      -60.97
+    ]
+  },
+  {
+    "code": "so",
+    "numericCode": "706",
+    "name": "ソマリア",
+    "reading": "そまりあ",
+    "englishName": "Somalia",
+    "region": "africa",
+    "capital": "Mogadishu",
+    "capitalReading": "mogadishu",
+    "areaKm2": 637657,
+    "population": 15008154,
+    "currency": "Somali shilling（SOS）",
+    "languages": [
+      "アラビア語",
+      "ソマリ語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%9E%E3%83%AA%E3%82%A2",
+    "latLng": [
+      10,
+      49
+    ]
+  },
+  {
+    "code": "sb",
+    "numericCode": "090",
+    "name": "ソロモン諸島",
+    "reading": "そろもんしょとう",
+    "englishName": "Solomon Islands",
+    "region": "oceania",
+    "capital": "Honiara",
+    "capitalReading": "honiara",
+    "areaKm2": 28896,
+    "population": 652858,
+    "currency": "Solomon Islands dollar（SBD）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "青い海とサンゴ礁",
+      "独自の自然・動物"
+    ],
+    "summary": "オセアニアにある{国|くに}。うつくしい{海|うみ}と{島|しま}ぐにの{自然|しぜん}がひろがります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%AD%E3%83%A2%E3%83%B3%E8%AB%B8%E5%B3%B6",
+    "latLng": [
+      -8,
+      159
+    ]
+  },
+  {
+    "code": "th",
+    "numericCode": "764",
+    "name": "タイ",
+    "reading": "たい",
+    "englishName": "Thailand",
+    "region": "asia",
+    "capital": "バンコク",
+    "capitalReading": "ばんこく",
+    "areaKm2": 513120,
+    "population": 69428524,
+    "currency": "バーツ（THB）",
+    "languages": [
+      "タイ語"
+    ],
+    "religions": [
+      "仏教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A4",
+    "latLng": [
+      15,
+      100
+    ]
+  },
+  {
+    "code": "tw",
+    "numericCode": "158",
+    "name": "台湾",
+    "reading": "たいわん",
+    "englishName": "Taiwan",
+    "region": "asia",
+    "capital": "台北",
+    "capitalReading": "たいぺい",
+    "areaKm2": 36193,
+    "population": 23500000,
+    "currency": "ニュー台湾ドル（TWD）",
+    "languages": [
+      "中国語"
+    ],
+    "religions": [
+      "仏教",
+      "道教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E5%8F%B0%E6%B9%BE",
+    "latLng": [
+      23.5,
+      121
+    ]
+  },
+  {
+    "code": "tj",
+    "numericCode": "762",
+    "name": "タジキスタン",
+    "reading": "たじきすたん",
+    "englishName": "Tajikistan",
+    "region": "asia",
+    "capital": "Dushanbe",
+    "capitalReading": "dushanbe",
+    "areaKm2": 143100,
+    "population": 9100837,
+    "currency": "Tajikistani somoni（TJS）",
+    "languages": [
+      "ロシア語",
+      "Tajik"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%B8%E3%82%AD%E3%82%B9%E3%82%BF%E3%83%B3",
+    "latLng": [
+      39,
+      71
+    ]
+  },
+  {
+    "code": "tz",
+    "numericCode": "834",
+    "name": "タンザニア",
+    "reading": "たんざにあ",
+    "englishName": "Tanzania",
+    "region": "africa",
+    "capital": "Dodoma",
+    "capitalReading": "dodoma",
+    "areaKm2": 945087,
+    "population": 67400000,
+    "currency": "Tanzanian shilling（TZS）",
+    "languages": [
+      "英語",
+      "スワヒリ語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%B3%E3%82%B6%E3%83%8B%E3%82%A2",
+    "latLng": [
+      -6,
+      35
+    ]
+  },
+  {
+    "code": "cz",
+    "numericCode": "203",
+    "name": "チェコ",
+    "reading": "ちぇこ",
+    "englishName": "Czechia",
+    "region": "europe",
+    "capital": "プラハ",
+    "capitalReading": "ぷらは",
+    "areaKm2": 78865,
+    "population": 10800000,
+    "currency": "チェココルナ（CZK）",
+    "languages": [
+      "チェコ語",
+      "スロバキア語"
+    ],
+    "religions": [
+      "キリスト教・イスラム教など"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%82%B3",
+    "latLng": [
+      49.75,
+      15.5
+    ]
+  },
+  {
+    "code": "td",
+    "numericCode": "148",
+    "name": "チャド",
+    "reading": "ちゃど",
+    "englishName": "Chad",
+    "region": "africa",
+    "capital": "N'Djamena",
+    "capitalReading": "n'djamena",
+    "areaKm2": 1284000,
+    "population": 15477751,
+    "currency": "CFAフラン（XAF）",
+    "languages": [
+      "アラビア語",
+      "フランス語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%89",
+    "latLng": [
+      15,
+      19
+    ]
+  },
+  {
+    "code": "cf",
+    "numericCode": "140",
+    "name": "中央アフリカ",
+    "reading": "ちゅうおうあふりか",
+    "englishName": "Central African Republic",
+    "region": "africa",
+    "capital": "Bangui",
+    "capitalReading": "bangui",
+    "areaKm2": 622984,
+    "population": 4666377,
+    "currency": "CFAフラン（XAF）",
+    "languages": [
+      "フランス語",
+      "Sango"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E3%82%A2%E3%83%95%E3%83%AA%E3%82%AB",
+    "latLng": [
+      7,
+      21
+    ]
+  },
+  {
+    "code": "cn",
+    "numericCode": "156",
+    "name": "中国",
+    "reading": "ちゅうごく",
+    "englishName": "China",
+    "region": "asia",
+    "capital": "北京",
+    "capitalReading": "ぺきん",
+    "areaKm2": 9706961,
+    "population": 1392730000,
+    "currency": "元（CNY）",
+    "languages": [
+      "中国語"
+    ],
+    "religions": [
+      "無宗教・いろいろ",
+      "仏教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD",
+    "latLng": [
+      35,
+      105
+    ]
+  },
+  {
+    "code": "tn",
+    "numericCode": "788",
+    "name": "チュニジア",
+    "reading": "ちゅにじあ",
+    "englishName": "Tunisia",
+    "region": "africa",
+    "capital": "Tunis",
+    "capitalReading": "tunis",
+    "areaKm2": 163610,
+    "population": 11565204,
+    "currency": "Tunisian dinar（TND）",
+    "languages": [
+      "アラビア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A5%E3%83%8B%E3%82%B8%E3%82%A2",
+    "latLng": [
+      34,
+      9
+    ]
+  },
+  {
+    "code": "cl",
+    "numericCode": "152",
+    "name": "チリ",
+    "reading": "ちり",
+    "englishName": "Chile",
+    "region": "south-america",
+    "capital": "サンティアゴ",
+    "capitalReading": "さんてぃあご",
+    "areaKm2": 756102,
+    "population": 18729160,
+    "currency": "チリペソ（CLP）",
+    "languages": [
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "コーヒー・フルーツ",
+      "情熱的な音楽とスポーツ"
+    ],
+    "summary": "{南米|なんべい}にある{国|くに}。{山|やま}や{森|もり}の{大自然|だいしぜん}と、サッカーなどのスポーツが{人気|にんき}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%AA",
+    "latLng": [
+      -30,
+      -71
+    ]
+  },
+  {
+    "code": "tv",
+    "numericCode": "798",
+    "name": "ツバル",
+    "reading": "つばる",
+    "englishName": "Tuvalu",
+    "region": "oceania",
+    "capital": "Funafuti",
+    "capitalReading": "funafuti",
+    "areaKm2": 26,
+    "population": 11508,
+    "currency": "オーストラリアドル（AUD）",
+    "languages": [
+      "英語",
+      "Tuvaluan"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "青い海とサンゴ礁",
+      "独自の自然・動物"
+    ],
+    "summary": "オセアニアにある{国|くに}。うつくしい{海|うみ}と{島|しま}ぐにの{自然|しぜん}がひろがります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%84%E3%83%90%E3%83%AB",
+    "latLng": [
+      -8,
+      178
+    ]
+  },
+  {
+    "code": "dk",
+    "numericCode": "208",
+    "name": "デンマーク",
+    "reading": "でんまーく",
+    "englishName": "Denmark",
+    "region": "europe",
+    "capital": "コペンハーゲン",
+    "capitalReading": "こぺんはーげん",
+    "areaKm2": 43094,
+    "population": 5793636,
+    "currency": "デンマーククローネ（DKK）",
+    "languages": [
+      "デンマーク語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%B3%E3%83%9E%E3%83%BC%E3%82%AF",
+    "latLng": [
+      56,
+      10
+    ]
+  },
+  {
+    "code": "de",
+    "numericCode": "276",
+    "name": "ドイツ",
+    "reading": "どいつ",
+    "englishName": "Germany",
+    "region": "europe",
+    "capital": "ベルリン",
+    "capitalReading": "べるりん",
+    "areaKm2": 357114,
+    "population": 82905782,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "ドイツ語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%82%A4%E3%83%84",
+    "latLng": [
+      51,
+      9
+    ]
+  },
+  {
+    "code": "tg",
+    "numericCode": "768",
+    "name": "トーゴ",
+    "reading": "とーご",
+    "englishName": "Togo",
+    "region": "africa",
+    "capital": "Lomé",
+    "capitalReading": "lomé",
+    "areaKm2": 56785,
+    "population": 7889094,
+    "currency": "CFAフラン（XOF）",
+    "languages": [
+      "フランス語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%BC%E3%82%B4",
+    "latLng": [
+      8,
+      1.17
+    ]
+  },
+  {
+    "code": "do",
+    "numericCode": "214",
+    "name": "ドミニカ共和国",
+    "reading": "どみにかきょうわこく",
+    "englishName": "Dominican Republic",
+    "region": "north-america",
+    "capital": "Santo Domingo",
+    "capitalReading": "santo domingo",
+    "areaKm2": 48671,
+    "population": 10627165,
+    "currency": "Dominican peso（DOP）",
+    "languages": [
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%9F%E3%83%8B%E3%82%AB%E5%85%B1%E5%92%8C%E5%9B%BD",
+    "latLng": [
+      19,
+      -70.67
+    ]
+  },
+  {
+    "code": "dm",
+    "numericCode": "212",
+    "name": "ドミニカ国",
+    "reading": "どみにかこく",
+    "englishName": "Dominica",
+    "region": "north-america",
+    "capital": "Roseau",
+    "capitalReading": "roseau",
+    "areaKm2": 751,
+    "population": 71625,
+    "currency": "Eastern Caribbean dollar（XCD）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%9F%E3%83%8B%E3%82%AB%E5%9B%BD",
+    "latLng": [
+      15.42,
+      -61.33
+    ]
+  },
+  {
+    "code": "tt",
+    "numericCode": "780",
+    "name": "トリニダード・トバゴ",
+    "reading": "とりにだーどとばご",
+    "englishName": "Trinidad and Tobago",
+    "region": "north-america",
+    "capital": "Port of Spain",
+    "capitalReading": "port of spain",
+    "areaKm2": 5130,
+    "population": 1389858,
+    "currency": "Trinidad and Tobago dollar（TTD）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AA%E3%83%8B%E3%83%80%E3%83%BC%E3%83%89%E3%83%BB%E3%83%88%E3%83%90%E3%82%B4",
+    "latLng": [
+      11,
+      -61
+    ]
+  },
+  {
+    "code": "tm",
+    "numericCode": "795",
+    "name": "トルクメニスタン",
+    "reading": "とるくめにすたん",
+    "englishName": "Turkmenistan",
+    "region": "asia",
+    "capital": "Ashgabat",
+    "capitalReading": "ashgabat",
+    "areaKm2": 488100,
+    "population": 5850908,
+    "currency": "Turkmenistan manat（TMT）",
+    "languages": [
+      "ロシア語",
+      "Turkmen"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AB%E3%82%AF%E3%83%A1%E3%83%8B%E3%82%B9%E3%82%BF%E3%83%B3",
+    "latLng": [
+      40,
+      60
+    ]
+  },
+  {
+    "code": "tr",
+    "numericCode": "792",
+    "name": "トルコ",
+    "reading": "とるこ",
+    "englishName": "Türkiye",
+    "region": "asia",
+    "capital": "アンカラ",
+    "capitalReading": "あんから",
+    "areaKm2": 783562,
+    "population": 1000000,
+    "currency": "トルコリラ（TRY）",
+    "languages": [
+      "トルコ語"
+    ],
+    "religions": [
+      "キリスト教・イスラム教など"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AB%E3%82%B3",
+    "latLng": [
+      39,
+      35
+    ]
+  },
+  {
+    "code": "to",
+    "numericCode": "776",
+    "name": "トンガ",
+    "reading": "とんが",
+    "englishName": "Tonga",
+    "region": "oceania",
+    "capital": "Nuku'alofa",
+    "capitalReading": "nuku'alofa",
+    "areaKm2": 747,
+    "population": 103197,
+    "currency": "Tongan paʻanga（TOP）",
+    "languages": [
+      "英語",
+      "Tongan"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "青い海とサンゴ礁",
+      "独自の自然・動物"
+    ],
+    "summary": "オセアニアにある{国|くに}。うつくしい{海|うみ}と{島|しま}ぐにの{自然|しぜん}がひろがります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%B3%E3%82%AC",
+    "latLng": [
+      -20,
+      -175
+    ]
+  },
+  {
+    "code": "ng",
+    "numericCode": "566",
+    "name": "ナイジェリア",
+    "reading": "ないじぇりあ",
+    "englishName": "Nigeria",
+    "region": "africa",
+    "capital": "アブジャ",
+    "capitalReading": "あぶじゃ",
+    "areaKm2": 923768,
+    "population": 195874740,
+    "currency": "ナイラ（NGN）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%82%A4%E3%82%B8%E3%82%A7%E3%83%AA%E3%82%A2",
+    "latLng": [
+      10,
+      8
+    ]
+  },
+  {
+    "code": "nr",
+    "numericCode": "520",
+    "name": "ナウル",
+    "reading": "なうる",
+    "englishName": "Nauru",
+    "region": "oceania",
+    "capital": "Yaren",
+    "capitalReading": "yaren",
+    "areaKm2": 21,
+    "population": 12704,
+    "currency": "オーストラリアドル（AUD）",
+    "languages": [
+      "英語",
+      "Nauru"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "青い海とサンゴ礁",
+      "独自の自然・動物"
+    ],
+    "summary": "オセアニアにある{国|くに}。うつくしい{海|うみ}と{島|しま}ぐにの{自然|しぜん}がひろがります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%82%A6%E3%83%AB",
+    "latLng": [
+      -0.53,
+      166.92
+    ]
+  },
+  {
+    "code": "na",
+    "numericCode": "516",
+    "name": "ナミビア",
+    "reading": "なみびあ",
+    "englishName": "Namibia",
+    "region": "africa",
+    "capital": "Windhoek",
+    "capitalReading": "windhoek",
+    "areaKm2": 825615,
+    "population": 2448255,
+    "currency": "Namibian dollar（NAD）",
+    "languages": [
+      "アフリカーンス語",
+      "ドイツ語",
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%9F%E3%83%93%E3%82%A2",
+    "latLng": [
+      -22,
+      17
+    ]
+  },
+  {
+    "code": "ni",
+    "numericCode": "558",
+    "name": "ニカラグア",
+    "reading": "にからぐあ",
+    "englishName": "Nicaragua",
+    "region": "north-america",
+    "capital": "Managua",
+    "capitalReading": "managua",
+    "areaKm2": 130373,
+    "population": 6465513,
+    "currency": "Nicaraguan córdoba（NIO）",
+    "languages": [
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%AB%E3%83%A9%E3%82%B0%E3%82%A2",
+    "latLng": [
+      13,
+      -85
+    ]
+  },
+  {
+    "code": "ne",
+    "numericCode": "562",
+    "name": "ニジェール",
+    "reading": "にじぇーる",
+    "englishName": "Niger",
+    "region": "africa",
+    "capital": "Niamey",
+    "capitalReading": "niamey",
+    "areaKm2": 1267000,
+    "population": 22442948,
+    "currency": "CFAフラン（XOF）",
+    "languages": [
+      "フランス語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%B8%E3%82%A7%E3%83%BC%E3%83%AB",
+    "latLng": [
+      16,
+      8
+    ]
+  },
+  {
+    "code": "jp",
+    "numericCode": "392",
+    "name": "日本",
+    "reading": "にほん",
+    "englishName": "Japan",
+    "region": "asia",
+    "capital": "東京",
+    "capitalReading": "とうきょう",
+    "areaKm2": 377930,
+    "population": 126529100,
+    "currency": "円（JPY）",
+    "languages": [
+      "日本語"
+    ],
+    "religions": [
+      "神道",
+      "仏教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC",
+    "latLng": [
+      36,
+      138
+    ]
+  },
+  {
+    "code": "nz",
+    "numericCode": "554",
+    "name": "ニュージーランド",
+    "reading": "にゅーじーらんど",
+    "englishName": "New Zealand",
+    "region": "oceania",
+    "capital": "ウェリントン",
+    "capitalReading": "うぇりんとん",
+    "areaKm2": 270467,
+    "population": 4841000,
+    "currency": "ニュージーランドドル（NZD）",
+    "languages": [
+      "英語",
+      "Māori",
+      "New Zealand Sign Language"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "青い海とサンゴ礁",
+      "独自の自然・動物"
+    ],
+    "summary": "オセアニアにある{国|くに}。うつくしい{海|うみ}と{島|しま}ぐにの{自然|しぜん}がひろがります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89",
+    "latLng": [
+      -41,
+      174
+    ]
+  },
+  {
+    "code": "np",
+    "numericCode": "524",
+    "name": "ネパール",
+    "reading": "ねぱーる",
+    "englishName": "Nepal",
+    "region": "asia",
+    "capital": "Kathmandu",
+    "capitalReading": "kathmandu",
+    "areaKm2": 147181,
+    "population": 28087871,
+    "currency": "Nepalese rupee（NPR）",
+    "languages": [
+      "ネパール語"
+    ],
+    "religions": [
+      "ヒンドゥー教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%83%91%E3%83%BC%E3%83%AB",
+    "latLng": [
+      28,
+      84
+    ]
+  },
+  {
+    "code": "no",
+    "numericCode": "578",
+    "name": "ノルウェー",
+    "reading": "のるうぇー",
+    "englishName": "Norway",
+    "region": "europe",
+    "capital": "オスロ",
+    "capitalReading": "おすろ",
+    "areaKm2": 323802,
+    "population": 5311916,
+    "currency": "ノルウェークローネ（NOK）",
+    "languages": [
+      "Norwegian Nynorsk",
+      "Norwegian Bokmål",
+      "Sami"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%8E%E3%83%AB%E3%82%A6%E3%82%A7%E3%83%BC",
+    "latLng": [
+      62,
+      10
+    ]
+  },
+  {
+    "code": "bh",
+    "numericCode": "048",
+    "name": "バーレーン",
+    "reading": "ばーれーん",
+    "englishName": "Bahrain",
+    "region": "asia",
+    "capital": "Manama",
+    "capitalReading": "manama",
+    "areaKm2": 765,
+    "population": 1569439,
+    "currency": "Bahraini dinar（BHD）",
+    "languages": [
+      "アラビア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%BC%E3%83%AC%E3%83%BC%E3%83%B3",
+    "latLng": [
+      26,
+      50.55
+    ]
+  },
+  {
+    "code": "ht",
+    "numericCode": "332",
+    "name": "ハイチ",
+    "reading": "はいち",
+    "englishName": "Haiti",
+    "region": "north-america",
+    "capital": "Port-au-Prince",
+    "capitalReading": "port-au-prince",
+    "areaKm2": 27750,
+    "population": 11123176,
+    "currency": "Haitian gourde（HTG）",
+    "languages": [
+      "フランス語",
+      "Haitian Creole"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%A4%E3%83%81",
+    "latLng": [
+      19,
+      -72.42
+    ]
+  },
+  {
+    "code": "pk",
+    "numericCode": "586",
+    "name": "パキスタン",
+    "reading": "ぱきすたん",
+    "englishName": "Pakistan",
+    "region": "asia",
+    "capital": "Islamabad",
+    "capitalReading": "islamabad",
+    "areaKm2": 881912,
+    "population": 212215030,
+    "currency": "Pakistani rupee（PKR）",
+    "languages": [
+      "英語",
+      "ウルドゥー語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%82%AD%E3%82%B9%E3%82%BF%E3%83%B3",
+    "latLng": [
+      30,
+      70
+    ]
+  },
+  {
+    "code": "va",
+    "numericCode": "336",
+    "name": "バチカン市国",
+    "reading": "ばちかんしこく",
+    "englishName": "Vatican City",
+    "region": "europe",
+    "capital": "Vatican City",
+    "capitalReading": "vatican city",
+    "areaKm2": 1,
+    "population": 800,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "イタリア語",
+      "Latin"
+    ],
+    "religions": [
+      "キリスト教・イスラム教など"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%81%E3%82%AB%E3%83%B3%E5%B8%82%E5%9B%BD",
+    "latLng": [
+      41.9,
+      12.45
+    ]
+  },
+  {
+    "code": "pa",
+    "numericCode": "591",
+    "name": "パナマ",
+    "reading": "ぱなま",
+    "englishName": "Panama",
+    "region": "north-america",
+    "capital": "Panama City",
+    "capitalReading": "panama city",
+    "areaKm2": 75417,
+    "population": 4176873,
+    "currency": "Panamanian balboa（PAB）",
+    "languages": [
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%8A%E3%83%9E",
+    "latLng": [
+      9,
+      -80
+    ]
+  },
+  {
+    "code": "vu",
+    "numericCode": "548",
+    "name": "バヌアツ",
+    "reading": "ばぬあつ",
+    "englishName": "Vanuatu",
+    "region": "oceania",
+    "capital": "Port Vila",
+    "capitalReading": "port vila",
+    "areaKm2": 12189,
+    "population": 292680,
+    "currency": "Vanuatu vatu（VUV）",
+    "languages": [
+      "Bislama",
+      "英語",
+      "フランス語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "青い海とサンゴ礁",
+      "独自の自然・動物"
+    ],
+    "summary": "オセアニアにある{国|くに}。うつくしい{海|うみ}と{島|しま}ぐにの{自然|しぜん}がひろがります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%8C%E3%82%A2%E3%83%84",
+    "latLng": [
+      -16,
+      167
+    ]
+  },
+  {
+    "code": "bs",
+    "numericCode": "044",
+    "name": "バハマ",
+    "reading": "ばはま",
+    "englishName": "Bahamas",
+    "region": "north-america",
+    "capital": "Nassau",
+    "capitalReading": "nassau",
+    "areaKm2": 13943,
+    "population": 412000,
+    "currency": "Bahamian dollar（BSD）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%8F%E3%83%9E",
+    "latLng": [
+      24.25,
+      -76
+    ]
+  },
+  {
+    "code": "pg",
+    "numericCode": "598",
+    "name": "パプアニューギニア",
+    "reading": "ぱぷあにゅーぎにあ",
+    "englishName": "Papua New Guinea",
+    "region": "oceania",
+    "capital": "Port Moresby",
+    "capitalReading": "port moresby",
+    "areaKm2": 462840,
+    "population": 8606316,
+    "currency": "Papua New Guinean kina（PGK）",
+    "languages": [
+      "英語",
+      "Hiri Motu",
+      "Tok Pisin"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "青い海とサンゴ礁",
+      "独自の自然・動物"
+    ],
+    "summary": "オセアニアにある{国|くに}。うつくしい{海|うみ}と{島|しま}ぐにの{自然|しぜん}がひろがります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%97%E3%82%A2%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%AE%E3%83%8B%E3%82%A2",
+    "latLng": [
+      -6,
+      147
+    ]
+  },
+  {
+    "code": "pw",
+    "numericCode": "585",
+    "name": "パラオ",
+    "reading": "ぱらお",
+    "englishName": "Palau",
+    "region": "oceania",
+    "capital": "Ngerulmud",
+    "capitalReading": "ngerulmud",
+    "areaKm2": 459,
+    "population": 17907,
+    "currency": "アメリカドル（USD）",
+    "languages": [
+      "英語",
+      "Palauan"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "青い海とサンゴ礁",
+      "独自の自然・動物"
+    ],
+    "summary": "オセアニアにある{国|くに}。うつくしい{海|うみ}と{島|しま}ぐにの{自然|しぜん}がひろがります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%A9%E3%82%AA",
+    "latLng": [
+      7.5,
+      134.5
+    ]
+  },
+  {
+    "code": "py",
+    "numericCode": "600",
+    "name": "パラグアイ",
+    "reading": "ぱらぐあい",
+    "englishName": "Paraguay",
+    "region": "south-america",
+    "capital": "アスンシオン",
+    "capitalReading": "あすんしおん",
+    "areaKm2": 406752,
+    "population": 6956071,
+    "currency": "グアラニー（PYG）",
+    "languages": [
+      "Guaraní",
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "コーヒー・フルーツ",
+      "情熱的な音楽とスポーツ"
+    ],
+    "summary": "{南米|なんべい}にある{国|くに}。{山|やま}や{森|もり}の{大自然|だいしぜん}と、サッカーなどのスポーツが{人気|にんき}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%A9%E3%82%B0%E3%82%A2%E3%82%A4",
+    "latLng": [
+      -23,
+      -58
+    ]
+  },
+  {
+    "code": "bb",
+    "numericCode": "052",
+    "name": "バルバドス",
+    "reading": "ばるばどす",
+    "englishName": "Barbados",
+    "region": "north-america",
+    "capital": "Bridgetown",
+    "capitalReading": "bridgetown",
+    "areaKm2": 430,
+    "population": 286641,
+    "currency": "Barbadian dollar（BBD）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%AB%E3%83%90%E3%83%89%E3%82%B9",
+    "latLng": [
+      13.17,
+      -59.53
+    ]
+  },
+  {
+    "code": "ps",
+    "numericCode": "275",
+    "name": "パレスチナ",
+    "reading": "ぱれすちな",
+    "englishName": "Palestine",
+    "region": "asia",
+    "capital": "Ramallah",
+    "capitalReading": "ramallah",
+    "areaKm2": 6220,
+    "population": 5100000,
+    "currency": "エジプトポンド（EGP）",
+    "languages": [
+      "アラビア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%AC%E3%82%B9%E3%83%81%E3%83%8A",
+    "latLng": [
+      31.9,
+      35.2
+    ]
+  },
+  {
+    "code": "hu",
+    "numericCode": "348",
+    "name": "ハンガリー",
+    "reading": "はんがりー",
+    "englishName": "Hungary",
+    "region": "europe",
+    "capital": "Budapest",
+    "capitalReading": "budapest",
+    "areaKm2": 93028,
+    "population": 9775564,
+    "currency": "Hungarian forint（HUF）",
+    "languages": [
+      "ハンガリー語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%82%AC%E3%83%AA%E3%83%BC",
+    "latLng": [
+      47,
+      20
+    ]
+  },
+  {
+    "code": "bd",
+    "numericCode": "050",
+    "name": "バングラデシュ",
+    "reading": "ばんぐらでしゅ",
+    "englishName": "Bangladesh",
+    "region": "asia",
+    "capital": "Dhaka",
+    "capitalReading": "dhaka",
+    "areaKm2": 147570,
+    "population": 161356039,
+    "currency": "Bangladeshi taka（BDT）",
+    "languages": [
+      "ベンガル語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%87%E3%82%B7%E3%83%A5",
+    "latLng": [
+      24,
+      90
+    ]
+  },
+  {
+    "code": "tl",
+    "numericCode": "626",
+    "name": "東ティモール",
+    "reading": "ひがしてぃもーる",
+    "englishName": "Timor-Leste",
+    "region": "asia",
+    "capital": "Dili",
+    "capitalReading": "dili",
+    "areaKm2": 14874,
+    "population": 1360000,
+    "currency": "アメリカドル（USD）",
+    "languages": [
+      "ポルトガル語",
+      "Tetum"
+    ],
+    "religions": [
+      "キリスト教・イスラム教など"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E3%83%86%E3%82%A3%E3%83%A2%E3%83%BC%E3%83%AB",
+    "latLng": [
+      -8.83,
+      125.92
+    ]
+  },
+  {
+    "code": "fj",
+    "numericCode": "242",
+    "name": "フィジー",
+    "reading": "ふぃじー",
+    "englishName": "Fiji",
+    "region": "oceania",
+    "capital": "Suva",
+    "capitalReading": "suva",
+    "areaKm2": 18272,
+    "population": 1000000,
+    "currency": "Fijian dollar（FJD）",
+    "languages": [
+      "英語",
+      "Fijian",
+      "Fiji Hindi"
+    ],
+    "religions": [
+      "キリスト教・イスラム教など"
+    ],
+    "specialties": [
+      "青い海とサンゴ礁",
+      "独自の自然・動物"
+    ],
+    "summary": "オセアニアにある{国|くに}。うつくしい{海|うみ}と{島|しま}ぐにの{自然|しぜん}がひろがります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%82%B8%E3%83%BC",
+    "latLng": [
+      -18,
+      175
+    ]
+  },
+  {
+    "code": "ph",
+    "numericCode": "608",
+    "name": "フィリピン",
+    "reading": "ふぃりぴん",
+    "englishName": "Philippines",
+    "region": "asia",
+    "capital": "マニラ",
+    "capitalReading": "まにら",
+    "areaKm2": 342353,
+    "population": 106651922,
+    "currency": "フィリピンペソ（PHP）",
+    "languages": [
+      "英語",
+      "フィリピン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%AA%E3%83%94%E3%83%B3",
+    "latLng": [
+      13,
+      122
+    ]
+  },
+  {
+    "code": "fi",
+    "numericCode": "246",
+    "name": "フィンランド",
+    "reading": "ふぃんらんど",
+    "englishName": "Finland",
+    "region": "europe",
+    "capital": "ヘルシンキ",
+    "capitalReading": "へるしんき",
+    "areaKm2": 338424,
+    "population": 5515525,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "フィンランド語",
+      "スウェーデン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%B3%E3%83%A9%E3%83%B3%E3%83%89",
+    "latLng": [
+      64,
+      26
+    ]
+  },
+  {
+    "code": "bt",
+    "numericCode": "064",
+    "name": "ブータン",
+    "reading": "ぶーたん",
+    "englishName": "Bhutan",
+    "region": "asia",
+    "capital": "Thimphu",
+    "capitalReading": "thimphu",
+    "areaKm2": 38394,
+    "population": 754394,
+    "currency": "Bhutanese ngultrum（BTN）",
+    "languages": [
+      "Dzongkha"
+    ],
+    "religions": [
+      "仏教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%BC%E3%82%BF%E3%83%B3",
+    "latLng": [
+      27.5,
+      90.5
+    ]
+  },
+  {
+    "code": "br",
+    "numericCode": "076",
+    "name": "ブラジル",
+    "reading": "ぶらじる",
+    "englishName": "Brazil",
+    "region": "south-america",
+    "capital": "ブラジリア",
+    "capitalReading": "ぶらじりあ",
+    "areaKm2": 8515767,
+    "population": 209469333,
+    "currency": "レアル（BRL）",
+    "languages": [
+      "ポルトガル語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "コーヒー・フルーツ",
+      "情熱的な音楽とスポーツ"
+    ],
+    "summary": "{南米|なんべい}にある{国|くに}。{山|やま}や{森|もり}の{大自然|だいしぜん}と、サッカーなどのスポーツが{人気|にんき}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%82%B8%E3%83%AB",
+    "latLng": [
+      -10,
+      -55
+    ]
+  },
+  {
+    "code": "fr",
+    "numericCode": "250",
+    "name": "フランス",
+    "reading": "ふらんす",
+    "englishName": "France",
+    "region": "europe",
+    "capital": "パリ",
+    "capitalReading": "ぱり",
+    "areaKm2": 551695,
+    "population": 66977107,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "フランス語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9",
+    "latLng": [
+      46,
+      2
+    ]
+  },
+  {
+    "code": "bg",
+    "numericCode": "100",
+    "name": "ブルガリア",
+    "reading": "ぶるがりあ",
+    "englishName": "Bulgaria",
+    "region": "europe",
+    "capital": "Sofia",
+    "capitalReading": "sofia",
+    "areaKm2": 110879,
+    "population": 7025037,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "ブルガリア語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AB%E3%82%AC%E3%83%AA%E3%82%A2",
+    "latLng": [
+      43,
+      25
+    ]
+  },
+  {
+    "code": "bf",
+    "numericCode": "854",
+    "name": "ブルキナファソ",
+    "reading": "ぶるきなふぁそ",
+    "englishName": "Burkina Faso",
+    "region": "africa",
+    "capital": "Ouagadougou",
+    "capitalReading": "ouagadougou",
+    "areaKm2": 272967,
+    "population": 19751535,
+    "currency": "CFAフラン（XOF）",
+    "languages": [
+      "フランス語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AB%E3%82%AD%E3%83%8A%E3%83%95%E3%82%A1%E3%82%BD",
+    "latLng": [
+      13,
+      -2
+    ]
+  },
+  {
+    "code": "bn",
+    "numericCode": "096",
+    "name": "ブルネイ",
+    "reading": "ぶるねい",
+    "englishName": "Brunei",
+    "region": "asia",
+    "capital": "Bandar Seri Begawan",
+    "capitalReading": "bandar seri begawan",
+    "areaKm2": 5765,
+    "population": 452000,
+    "currency": "Brunei dollar（BND）",
+    "languages": [
+      "マレー語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AB%E3%83%8D%E3%82%A4",
+    "latLng": [
+      4.5,
+      114.67
+    ]
+  },
+  {
+    "code": "bi",
+    "numericCode": "108",
+    "name": "ブルンジ",
+    "reading": "ぶるんじ",
+    "englishName": "Burundi",
+    "region": "africa",
+    "capital": "Gitega",
+    "capitalReading": "gitega",
+    "areaKm2": 27834,
+    "population": 11175378,
+    "currency": "Burundian franc（BIF）",
+    "languages": [
+      "フランス語",
+      "Kirundi"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AB%E3%83%B3%E3%82%B8",
+    "latLng": [
+      -3.5,
+      30
+    ]
+  },
+  {
+    "code": "vn",
+    "numericCode": "704",
+    "name": "ベトナム",
+    "reading": "べとなむ",
+    "englishName": "Vietnam",
+    "region": "asia",
+    "capital": "ハノイ",
+    "capitalReading": "はのい",
+    "areaKm2": 331212,
+    "population": 98800000,
+    "currency": "ドン（VND）",
+    "languages": [
+      "ベトナム語"
+    ],
+    "religions": [
+      "伝統宗教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0",
+    "latLng": [
+      16.17,
+      107.83
+    ]
+  },
+  {
+    "code": "bj",
+    "numericCode": "204",
+    "name": "ベナン",
+    "reading": "べなん",
+    "englishName": "Benin",
+    "region": "africa",
+    "capital": "Porto-Novo",
+    "capitalReading": "porto-novo",
+    "areaKm2": 112622,
+    "population": 11485048,
+    "currency": "CFAフラン（XOF）",
+    "languages": [
+      "フランス語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%8A%E3%83%B3",
+    "latLng": [
+      9.5,
+      2.25
+    ]
+  },
+  {
+    "code": "ve",
+    "numericCode": "862",
+    "name": "ベネズエラ",
+    "reading": "べねずえら",
+    "englishName": "Venezuela",
+    "region": "south-america",
+    "capital": "Caracas",
+    "capitalReading": "caracas",
+    "areaKm2": 916445,
+    "population": 28800000,
+    "currency": "Venezuelan bolívar soberano（VES）",
+    "languages": [
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "コーヒー・フルーツ",
+      "情熱的な音楽とスポーツ"
+    ],
+    "summary": "{南米|なんべい}にある{国|くに}。{山|やま}や{森|もり}の{大自然|だいしぜん}と、サッカーなどのスポーツが{人気|にんき}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%8D%E3%82%BA%E3%82%A8%E3%83%A9",
+    "latLng": [
+      8,
+      -66
+    ]
+  },
+  {
+    "code": "by",
+    "numericCode": "112",
+    "name": "ベラルーシ",
+    "reading": "べらるーし",
+    "englishName": "Belarus",
+    "region": "europe",
+    "capital": "Minsk",
+    "capitalReading": "minsk",
+    "areaKm2": 207600,
+    "population": 9483499,
+    "currency": "Belarusian ruble（BYN）",
+    "languages": [
+      "Belarusian",
+      "ロシア語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%A9%E3%83%AB%E3%83%BC%E3%82%B7",
+    "latLng": [
+      53,
+      28
+    ]
+  },
+  {
+    "code": "bz",
+    "numericCode": "084",
+    "name": "ベリーズ",
+    "reading": "べりーず",
+    "englishName": "Belize",
+    "region": "north-america",
+    "capital": "Belmopan",
+    "capitalReading": "belmopan",
+    "areaKm2": 22966,
+    "population": 383071,
+    "currency": "Belize dollar（BZD）",
+    "languages": [
+      "Belizean Creole",
+      "英語",
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%AA%E3%83%BC%E3%82%BA",
+    "latLng": [
+      17.25,
+      -88.75
+    ]
+  },
+  {
+    "code": "pe",
+    "numericCode": "604",
+    "name": "ペルー",
+    "reading": "ぺるー",
+    "englishName": "Peru",
+    "region": "south-america",
+    "capital": "リマ",
+    "capitalReading": "りま",
+    "areaKm2": 1285216,
+    "population": 31989256,
+    "currency": "ソル（PEN）",
+    "languages": [
+      "Aymara",
+      "ケチュア語",
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "コーヒー・フルーツ",
+      "情熱的な音楽とスポーツ"
+    ],
+    "summary": "{南米|なんべい}にある{国|くに}。{山|やま}や{森|もり}の{大自然|だいしぜん}と、サッカーなどのスポーツが{人気|にんき}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%AB%E3%83%BC",
+    "latLng": [
+      -10,
+      -76
+    ]
+  },
+  {
+    "code": "be",
+    "numericCode": "056",
+    "name": "ベルギー",
+    "reading": "べるぎー",
+    "englishName": "Belgium",
+    "region": "europe",
+    "capital": "ブリュッセル",
+    "capitalReading": "ぶりゅっせる",
+    "areaKm2": 30528,
+    "population": 11433256,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "ドイツ語",
+      "フランス語",
+      "オランダ語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC",
+    "latLng": [
+      50.83,
+      4
+    ]
+  },
+  {
+    "code": "pl",
+    "numericCode": "616",
+    "name": "ポーランド",
+    "reading": "ぽーらんど",
+    "englishName": "Poland",
+    "region": "europe",
+    "capital": "ワルシャワ",
+    "capitalReading": "わるしゃわ",
+    "areaKm2": 312679,
+    "population": 37974750,
+    "currency": "ズウォティ（PLN）",
+    "languages": [
+      "ポーランド語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89",
+    "latLng": [
+      52,
+      20
+    ]
+  },
+  {
+    "code": "ba",
+    "numericCode": "070",
+    "name": "ボスニア・ヘルツェゴビナ",
+    "reading": "ぼすにあへるつぇごびな",
+    "englishName": "Bosnia and Herzegovina",
+    "region": "europe",
+    "capital": "Sarajevo",
+    "capitalReading": "sarajevo",
+    "areaKm2": 51209,
+    "population": 3323929,
+    "currency": "Bosnia and Herzegovina convertible mark（BAM）",
+    "languages": [
+      "ボスニア語",
+      "クロアチア語",
+      "セルビア語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%82%B9%E3%83%8B%E3%82%A2%E3%83%BB%E3%83%98%E3%83%AB%E3%83%84%E3%82%A7%E3%82%B4%E3%83%93%E3%83%8A",
+    "latLng": [
+      44,
+      18
+    ]
+  },
+  {
+    "code": "bw",
+    "numericCode": "072",
+    "name": "ボツワナ",
+    "reading": "ぼつわな",
+    "englishName": "Botswana",
+    "region": "africa",
+    "capital": "Gaborone",
+    "capitalReading": "gaborone",
+    "areaKm2": 582000,
+    "population": 2254126,
+    "currency": "Botswana pula（BWP）",
+    "languages": [
+      "英語",
+      "Tswana"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%84%E3%83%AF%E3%83%8A",
+    "latLng": [
+      -22,
+      24
+    ]
+  },
+  {
+    "code": "bo",
+    "numericCode": "068",
+    "name": "ボリビア",
+    "reading": "ぼりびあ",
+    "englishName": "Bolivia",
+    "region": "south-america",
+    "capital": "Sucre",
+    "capitalReading": "sucre",
+    "areaKm2": 1098581,
+    "population": 12300000,
+    "currency": "Bolivian boliviano（BOB）",
+    "languages": [
+      "Aymara",
+      "Guaraní",
+      "ケチュア語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "コーヒー・フルーツ",
+      "情熱的な音楽とスポーツ"
+    ],
+    "summary": "{南米|なんべい}にある{国|くに}。{山|やま}や{森|もり}の{大自然|だいしぜん}と、サッカーなどのスポーツが{人気|にんき}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%AA%E3%83%93%E3%82%A2",
+    "latLng": [
+      -17,
+      -65
+    ]
+  },
+  {
+    "code": "pt",
+    "numericCode": "620",
+    "name": "ポルトガル",
+    "reading": "ぽるとがる",
+    "englishName": "Portugal",
+    "region": "europe",
+    "capital": "リスボン",
+    "capitalReading": "りすぼん",
+    "areaKm2": 92090,
+    "population": 10283822,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "ポルトガル語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%AB%E3%83%88%E3%82%AC%E3%83%AB",
+    "latLng": [
+      39.5,
+      -8
+    ]
+  },
+  {
+    "code": "hn",
+    "numericCode": "340",
+    "name": "ホンジュラス",
+    "reading": "ほんじゅらす",
+    "englishName": "Honduras",
+    "region": "north-america",
+    "capital": "Tegucigalpa",
+    "capitalReading": "tegucigalpa",
+    "areaKm2": 112492,
+    "population": 9587522,
+    "currency": "Honduran lempira（HNL）",
+    "languages": [
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%A9%E3%82%B9",
+    "latLng": [
+      15,
+      -86.5
+    ]
+  },
+  {
+    "code": "mh",
+    "numericCode": "584",
+    "name": "マーシャル諸島",
+    "reading": "まーしゃるしょとう",
+    "englishName": "Marshall Islands",
+    "region": "oceania",
+    "capital": "Majuro",
+    "capitalReading": "majuro",
+    "areaKm2": 181,
+    "population": 58413,
+    "currency": "アメリカドル（USD）",
+    "languages": [
+      "英語",
+      "Marshallese"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "青い海とサンゴ礁",
+      "独自の自然・動物"
+    ],
+    "summary": "オセアニアにある{国|くに}。うつくしい{海|うみ}と{島|しま}ぐにの{自然|しぜん}がひろがります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%AB%E8%AB%B8%E5%B3%B6",
+    "latLng": [
+      9,
+      168
+    ]
+  },
+  {
+    "code": "mg",
+    "numericCode": "450",
+    "name": "マダガスカル",
+    "reading": "まだがすかる",
+    "englishName": "Madagascar",
+    "region": "africa",
+    "capital": "Antananarivo",
+    "capitalReading": "antananarivo",
+    "areaKm2": 587041,
+    "population": 26262368,
+    "currency": "Malagasy ariary（MGA）",
+    "languages": [
+      "フランス語",
+      "Malagasy"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%80%E3%82%AC%E3%82%B9%E3%82%AB%E3%83%AB",
+    "latLng": [
+      -20,
+      47
+    ]
+  },
+  {
+    "code": "mw",
+    "numericCode": "454",
+    "name": "マラウイ",
+    "reading": "まらうい",
+    "englishName": "Malawi",
+    "region": "africa",
+    "capital": "Lilongwe",
+    "capitalReading": "lilongwe",
+    "areaKm2": 118484,
+    "population": 18143315,
+    "currency": "Malawian kwacha（MWK）",
+    "languages": [
+      "英語",
+      "Chewa"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%A9%E3%82%A6%E3%82%A4",
+    "latLng": [
+      -13.5,
+      34
+    ]
+  },
+  {
+    "code": "ml",
+    "numericCode": "466",
+    "name": "マリ",
+    "reading": "まり",
+    "englishName": "Mali",
+    "region": "africa",
+    "capital": "Bamako",
+    "capitalReading": "bamako",
+    "areaKm2": 1240192,
+    "population": 19077690,
+    "currency": "CFAフラン（XOF）",
+    "languages": [
+      "フランス語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AA",
+    "latLng": [
+      17,
+      -4
+    ]
+  },
+  {
+    "code": "mt",
+    "numericCode": "470",
+    "name": "マルタ",
+    "reading": "まるた",
+    "englishName": "Malta",
+    "region": "europe",
+    "capital": "Valletta",
+    "capitalReading": "valletta",
+    "areaKm2": 316,
+    "population": 484630,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "英語",
+      "Maltese"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%BF",
+    "latLng": [
+      35.83,
+      14.58
+    ]
+  },
+  {
+    "code": "my",
+    "numericCode": "458",
+    "name": "マレーシア",
+    "reading": "まれーしあ",
+    "englishName": "Malaysia",
+    "region": "asia",
+    "capital": "クアラルンプール",
+    "capitalReading": "くあらるんぷーる",
+    "areaKm2": 330803,
+    "population": 31528585,
+    "currency": "リンギット（MYR）",
+    "languages": [
+      "英語",
+      "マレー語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AC%E3%83%BC%E3%82%B7%E3%82%A2",
+    "latLng": [
+      2.5,
+      112.5
+    ]
+  },
+  {
+    "code": "fm",
+    "numericCode": "583",
+    "name": "ミクロネシア",
+    "reading": "みくろねしあ",
+    "englishName": "Micronesia",
+    "region": "oceania",
+    "capital": "Palikir",
+    "capitalReading": "palikir",
+    "areaKm2": 702,
+    "population": 115000,
+    "currency": "アメリカドル（USD）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教・イスラム教など"
+    ],
+    "specialties": [
+      "青い海とサンゴ礁",
+      "独自の自然・動物"
+    ],
+    "summary": "オセアニアにある{国|くに}。うつくしい{海|うみ}と{島|しま}ぐにの{自然|しぜん}がひろがります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%82%AF%E3%83%AD%E3%83%8D%E3%82%B7%E3%82%A2",
+    "latLng": [
+      6.92,
+      158.25
+    ]
+  },
+  {
+    "code": "za",
+    "numericCode": "710",
+    "name": "南アフリカ",
+    "reading": "みなみあふりか",
+    "englishName": "South Africa",
+    "region": "africa",
+    "capital": "プレトリア",
+    "capitalReading": "ぷれとりあ",
+    "areaKm2": 1221037,
+    "population": 57779622,
+    "currency": "ランド（ZAR）",
+    "languages": [
+      "アフリカーンス語",
+      "英語",
+      "Southern Ndebele"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E5%8D%97%E3%82%A2%E3%83%95%E3%83%AA%E3%82%AB",
+    "latLng": [
+      -29,
+      24
+    ]
+  },
+  {
+    "code": "ss",
+    "numericCode": "728",
+    "name": "南スーダン",
+    "reading": "みなみすーだん",
+    "englishName": "South Sudan",
+    "region": "africa",
+    "capital": "Juba",
+    "capitalReading": "juba",
+    "areaKm2": 619745,
+    "population": 10975920,
+    "currency": "South Sudanese pound（SSP）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E5%8D%97%E3%82%B9%E3%83%BC%E3%83%80%E3%83%B3",
+    "latLng": [
+      7,
+      30
+    ]
+  },
+  {
+    "code": "mm",
+    "numericCode": "104",
+    "name": "ミャンマー",
+    "reading": "みゃんまー",
+    "englishName": "Myanmar",
+    "region": "asia",
+    "capital": "Naypyidaw",
+    "capitalReading": "naypyidaw",
+    "areaKm2": 676578,
+    "population": 54500000,
+    "currency": "Burmese kyat（MMK）",
+    "languages": [
+      "ビルマ語"
+    ],
+    "religions": [
+      "仏教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A3%E3%83%B3%E3%83%9E%E3%83%BC",
+    "latLng": [
+      22,
+      98
+    ]
+  },
+  {
+    "code": "mx",
+    "numericCode": "484",
+    "name": "メキシコ",
+    "reading": "めきしこ",
+    "englishName": "Mexico",
+    "region": "north-america",
+    "capital": "メキシコシティ",
+    "capitalReading": "めきしこしてぃ",
+    "areaKm2": 1964375,
+    "population": 126190788,
+    "currency": "メキシコペソ（MXN）",
+    "languages": [
+      "スペイン語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "美しい海や自然",
+      "音楽・お祭り文化"
+    ],
+    "summary": "{北中米|ほくちゅうべい}・カリブにある{国|くに}。{海|うみ}や{自然|しぜん}、にぎやかな{文化|ぶんか}が{特徴|とくちょう}です。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%AD%E3%82%B7%E3%82%B3",
+    "latLng": [
+      23,
+      -102
+    ]
+  },
+  {
+    "code": "mu",
+    "numericCode": "480",
+    "name": "モーリシャス",
+    "reading": "もーりしゃす",
+    "englishName": "Mauritius",
+    "region": "africa",
+    "capital": "Port Louis",
+    "capitalReading": "port louis",
+    "areaKm2": 2040,
+    "population": 1265303,
+    "currency": "Mauritian rupee（MUR）",
+    "languages": [
+      "英語",
+      "フランス語",
+      "Mauritian Creole"
+    ],
+    "religions": [
+      "ヒンドゥー教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%BC%E3%83%AA%E3%82%B7%E3%83%A3%E3%82%B9",
+    "latLng": [
+      -20.28,
+      57.55
+    ]
+  },
+  {
+    "code": "mr",
+    "numericCode": "478",
+    "name": "モーリタニア",
+    "reading": "もーりたにあ",
+    "englishName": "Mauritania",
+    "region": "africa",
+    "capital": "Nouakchott",
+    "capitalReading": "nouakchott",
+    "areaKm2": 1030700,
+    "population": 4403319,
+    "currency": "Mauritanian ouguiya（MRU）",
+    "languages": [
+      "アラビア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%BC%E3%83%AA%E3%82%BF%E3%83%8B%E3%82%A2",
+    "latLng": [
+      20,
+      -12
+    ]
+  },
+  {
+    "code": "mz",
+    "numericCode": "508",
+    "name": "モザンビーク",
+    "reading": "もざんびーく",
+    "englishName": "Mozambique",
+    "region": "africa",
+    "capital": "Maputo",
+    "capitalReading": "maputo",
+    "areaKm2": 801590,
+    "population": 29495962,
+    "currency": "Mozambican metical（MZN）",
+    "languages": [
+      "ポルトガル語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%82%B6%E3%83%B3%E3%83%93%E3%83%BC%E3%82%AF",
+    "latLng": [
+      -18.25,
+      35
+    ]
+  },
+  {
+    "code": "mc",
+    "numericCode": "492",
+    "name": "モナコ",
+    "reading": "もなこ",
+    "englishName": "Monaco",
+    "region": "europe",
+    "capital": "Monaco",
+    "capitalReading": "monaco",
+    "areaKm2": 2,
+    "population": 38682,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "フランス語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%8A%E3%82%B3",
+    "latLng": [
+      43.73,
+      7.4
+    ]
+  },
+  {
+    "code": "mv",
+    "numericCode": "462",
+    "name": "モルディブ",
+    "reading": "もるでぃぶ",
+    "englishName": "Maldives",
+    "region": "asia",
+    "capital": "Malé",
+    "capitalReading": "malé",
+    "areaKm2": 300,
+    "population": 515696,
+    "currency": "Maldivian rufiyaa（MVR）",
+    "languages": [
+      "Maldivian"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%AB%E3%83%87%E3%82%A3%E3%83%96",
+    "latLng": [
+      3.25,
+      73
+    ]
+  },
+  {
+    "code": "md",
+    "numericCode": "498",
+    "name": "モルドバ",
+    "reading": "もるどば",
+    "englishName": "Moldova",
+    "region": "europe",
+    "capital": "Chișinău",
+    "capitalReading": "chișinău",
+    "areaKm2": 33846,
+    "population": 2500000,
+    "currency": "Moldovan leu（MDL）",
+    "languages": [
+      "Moldavian"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%AB%E3%83%89%E3%83%90",
+    "latLng": [
+      47,
+      29
+    ]
+  },
+  {
+    "code": "ma",
+    "numericCode": "504",
+    "name": "モロッコ",
+    "reading": "もろっこ",
+    "englishName": "Morocco",
+    "region": "africa",
+    "capital": "ラバト",
+    "capitalReading": "らばと",
+    "areaKm2": 446550,
+    "population": 36029138,
+    "currency": "モロッコディルハム（MAD）",
+    "languages": [
+      "アラビア語",
+      "Berber"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%AD%E3%83%83%E3%82%B3",
+    "latLng": [
+      32,
+      -5
+    ]
+  },
+  {
+    "code": "mn",
+    "numericCode": "496",
+    "name": "モンゴル",
+    "reading": "もんごる",
+    "englishName": "Mongolia",
+    "region": "asia",
+    "capital": "Ulan Bator",
+    "capitalReading": "ulan bator",
+    "areaKm2": 1564110,
+    "population": 3170208,
+    "currency": "Mongolian tögrög（MNT）",
+    "languages": [
+      "モンゴル語"
+    ],
+    "religions": [
+      "仏教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%B3%E3%82%B4%E3%83%AB",
+    "latLng": [
+      46,
+      105
+    ]
+  },
+  {
+    "code": "me",
+    "numericCode": "499",
+    "name": "モンテネグロ",
+    "reading": "もんてねぐろ",
+    "englishName": "Montenegro",
+    "region": "europe",
+    "capital": "Podgorica",
+    "capitalReading": "podgorica",
+    "areaKm2": 13812,
+    "population": 631219,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "Montenegrin"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%B3%E3%83%86%E3%83%8D%E3%82%B0%E3%83%AD",
+    "latLng": [
+      42.5,
+      19.3
+    ]
+  },
+  {
+    "code": "jo",
+    "numericCode": "400",
+    "name": "ヨルダン",
+    "reading": "よるだん",
+    "englishName": "Jordan",
+    "region": "asia",
+    "capital": "Amman",
+    "capitalReading": "amman",
+    "areaKm2": 89342,
+    "population": 9956011,
+    "currency": "Jordanian dinar（JOD）",
+    "languages": [
+      "アラビア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%A8%E3%83%AB%E3%83%80%E3%83%B3",
+    "latLng": [
+      31,
+      36
+    ]
+  },
+  {
+    "code": "la",
+    "numericCode": "418",
+    "name": "ラオス",
+    "reading": "らおす",
+    "englishName": "Laos",
+    "region": "asia",
+    "capital": "Vientiane",
+    "capitalReading": "vientiane",
+    "areaKm2": 236800,
+    "population": 7630000,
+    "currency": "Lao kip（LAK）",
+    "languages": [
+      "ラオ語"
+    ],
+    "religions": [
+      "仏教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%AA%E3%82%B9",
+    "latLng": [
+      18,
+      105
+    ]
+  },
+  {
+    "code": "lv",
+    "numericCode": "428",
+    "name": "ラトビア",
+    "reading": "らとびあ",
+    "englishName": "Latvia",
+    "region": "europe",
+    "capital": "Riga",
+    "capitalReading": "riga",
+    "areaKm2": 64559,
+    "population": 1927174,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "ラトビア語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%88%E3%83%93%E3%82%A2",
+    "latLng": [
+      57,
+      25
+    ]
+  },
+  {
+    "code": "lt",
+    "numericCode": "440",
+    "name": "リトアニア",
+    "reading": "りとあにあ",
+    "englishName": "Lithuania",
+    "region": "europe",
+    "capital": "Vilnius",
+    "capitalReading": "vilnius",
+    "areaKm2": 65300,
+    "population": 2801543,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "リトアニア語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%88%E3%82%A2%E3%83%8B%E3%82%A2",
+    "latLng": [
+      56,
+      24
+    ]
+  },
+  {
+    "code": "ly",
+    "numericCode": "434",
+    "name": "リビア",
+    "reading": "りびあ",
+    "englishName": "Libya",
+    "region": "africa",
+    "capital": "Tripoli",
+    "capitalReading": "tripoli",
+    "areaKm2": 1759540,
+    "population": 6880000,
+    "currency": "Libyan dinar（LYD）",
+    "languages": [
+      "アラビア語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%93%E3%82%A2",
+    "latLng": [
+      25,
+      17
+    ]
+  },
+  {
+    "code": "li",
+    "numericCode": "438",
+    "name": "リヒテンシュタイン",
+    "reading": "りひてんしゅたいん",
+    "englishName": "Liechtenstein",
+    "region": "europe",
+    "capital": "Vaduz",
+    "capitalReading": "vaduz",
+    "areaKm2": 160,
+    "population": 37910,
+    "currency": "スイスフラン（CHF）",
+    "languages": [
+      "ドイツ語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%92%E3%83%86%E3%83%B3%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%A4%E3%83%B3",
+    "latLng": [
+      47.27,
+      9.53
+    ]
+  },
+  {
+    "code": "lr",
+    "numericCode": "430",
+    "name": "リベリア",
+    "reading": "りべりあ",
+    "englishName": "Liberia",
+    "region": "africa",
+    "capital": "Monrovia",
+    "capitalReading": "monrovia",
+    "areaKm2": 111369,
+    "population": 4818977,
+    "currency": "Liberian dollar（LRD）",
+    "languages": [
+      "英語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%99%E3%83%AA%E3%82%A2",
+    "latLng": [
+      6.5,
+      -9.5
+    ]
+  },
+  {
+    "code": "ro",
+    "numericCode": "642",
+    "name": "ルーマニア",
+    "reading": "るーまにあ",
+    "englishName": "Romania",
+    "region": "europe",
+    "capital": "Bucharest",
+    "capitalReading": "bucharest",
+    "areaKm2": 238391,
+    "population": 19466145,
+    "currency": "Romanian leu（RON）",
+    "languages": [
+      "ルーマニア語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%83%BC%E3%83%9E%E3%83%8B%E3%82%A2",
+    "latLng": [
+      46,
+      25
+    ]
+  },
+  {
+    "code": "lu",
+    "numericCode": "442",
+    "name": "ルクセンブルク",
+    "reading": "るくせんぶるく",
+    "englishName": "Luxembourg",
+    "region": "europe",
+    "capital": "Luxembourg",
+    "capitalReading": "luxembourg",
+    "areaKm2": 2586,
+    "population": 607950,
+    "currency": "ユーロ（EUR）",
+    "languages": [
+      "ドイツ語",
+      "フランス語",
+      "Luxembourgish"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%96%E3%83%AB%E3%82%AF",
+    "latLng": [
+      49.75,
+      6.17
+    ]
+  },
+  {
+    "code": "rw",
+    "numericCode": "646",
+    "name": "ルワンダ",
+    "reading": "るわんだ",
+    "englishName": "Rwanda",
+    "region": "africa",
+    "capital": "Kigali",
+    "capitalReading": "kigali",
+    "areaKm2": 26338,
+    "population": 12301939,
+    "currency": "Rwandan franc（RWF）",
+    "languages": [
+      "英語",
+      "フランス語",
+      "Kinyarwanda"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%83%AF%E3%83%B3%E3%83%80",
+    "latLng": [
+      -2,
+      30
+    ]
+  },
+  {
+    "code": "ls",
+    "numericCode": "426",
+    "name": "レソト",
+    "reading": "れそと",
+    "englishName": "Lesotho",
+    "region": "africa",
+    "capital": "Maseru",
+    "capitalReading": "maseru",
+    "areaKm2": 30355,
+    "population": 2108132,
+    "currency": "Lesotho loti（LSL）",
+    "languages": [
+      "英語",
+      "Sotho"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "豊かな自然・野生動物",
+      "フルーツ・農産物"
+    ],
+    "summary": "アフリカにある{国|くに}。{広|ひろ}い{自然|しぜん}とあたたかい{人々|ひとびと}、{音楽|おんがく}の{文化|ぶんか}があります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%BD%E3%83%88",
+    "latLng": [
+      -29.5,
+      28.5
+    ]
+  },
+  {
+    "code": "lb",
+    "numericCode": "422",
+    "name": "レバノン",
+    "reading": "ればのん",
+    "englishName": "Lebanon",
+    "region": "asia",
+    "capital": "Beirut",
+    "capitalReading": "beirut",
+    "areaKm2": 10452,
+    "population": 6848925,
+    "currency": "Lebanese pound（LBP）",
+    "languages": [
+      "アラビア語",
+      "フランス語"
+    ],
+    "religions": [
+      "イスラム教"
+    ],
+    "specialties": [
+      "お米・スパイス料理",
+      "豊かな自然と歴史"
+    ],
+    "summary": "アジアにある{国|くに}。{歴史|れきし}や{食|た}べもの、{自然|しぜん}の{魅力|みりょく}がたくさんあります。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%90%E3%83%8E%E3%83%B3",
+    "latLng": [
+      33.83,
+      35.83
+    ]
+  },
+  {
+    "code": "ru",
+    "numericCode": "643",
+    "name": "ロシア",
+    "reading": "ろしあ",
+    "englishName": "Russia",
+    "region": "europe",
+    "capital": "モスクワ",
+    "capitalReading": "もすくわ",
+    "areaKm2": 17098242,
+    "population": 144200000,
+    "currency": "ルーブル（RUB）",
+    "languages": [
+      "ロシア語"
+    ],
+    "religions": [
+      "キリスト教"
+    ],
+    "specialties": [
+      "歴史ある街なみ",
+      "パン・チーズ文化"
+    ],
+    "summary": "ヨーロッパにある{国|くに}。{古|ふる}い{街|まち}なみや{文化|ぶんか}、スポーツがさかんです。",
+    "wikiUrl": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%82%B7%E3%82%A2",
+    "latLng": [
+      60,
+      100
+    ]
+  }
+]
